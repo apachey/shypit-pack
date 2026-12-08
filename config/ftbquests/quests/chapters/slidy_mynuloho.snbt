@@ -1,0 +1,60 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "slidy_mynuloho"
+	group: ""
+	icon: { id: "minecraft:brush", count: 1 }
+	id: "431D27A685CA5CC0"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1B6F581DE5FE72A3"
+			x: -3.0d
+			y: 0.0d
+			dependencies: []
+			tasks: [{ id: "182066F3A992B19C", type: "item", item: { id: "minecraft:brush", count: 1 }, count: 1L }]
+			rewards: [{ id: "69252B01CC97ED4F", type: "xp", xp: 10 }]
+		}
+		{
+			id: "5A83748FBAFC3F6B"
+			x: -1.0d
+			y: -1.0d
+			dependencies: ["1B6F581DE5FE72A3"]
+			tasks: [{ id: "0B0480C08487F5BF", type: "item", item: { id: "minecraft:decorated_pot", count: 1 }, count: 1L }]
+			rewards: [{ id: "53B30892DCF2ED48", type: "xp", xp: 15 }]
+		}
+		{
+			id: "57E70A7E8908A328"
+			x: -1.0d
+			y: 1.0d
+			dependencies: ["1B6F581DE5FE72A3"]
+			tasks: [{ id: "044C0DE1503CDE01", type: "item", item: { id: "betterarcheology:iron_brush", count: 1 }, count: 1L }]
+			rewards: [{ id: "68DF57211D473B18", type: "xp", xp: 15 }]
+		}
+		{
+			id: "62FAFDB36064CA58"
+			x: 1.0d
+			y: 1.0d
+			dependencies: ["57E70A7E8908A328"]
+			tasks: [{ id: "588B12CBFFD31D81", type: "item", item: { id: "betterarcheology:unidentified_artifact", count: 1 }, count: 1L }]
+			rewards: [{ id: "5E90DB087555F4F0", type: "xp", xp: 20 }]
+		}
+		{
+			id: "25AAE7694124EBE6"
+			x: 3.0d
+			y: 1.0d
+			dependencies: ["62FAFDB36064CA58"]
+			tasks: [{ id: "2C00AE33AD152787", type: "item", item: { id: "betterarcheology:archeology_table", count: 1 }, count: 1L }]
+			rewards: [{ id: "701BE3C37ED110B5", type: "xp", xp: 20 }]
+		}
+		{
+			id: "3C689AA05DDF25DE"
+			x: 3.0d
+			y: -1.0d
+			dependencies: ["5A83748FBAFC3F6B"]
+			tasks: [{ id: "3A2B3D33FF199B3B", type: "item", item: { id: "betterarcheology:villager_fossil", count: 1 }, count: 1L }]
+			rewards: [{ id: "5B844E05949EE11F", type: "xp", xp: 30 }]
+		}
+	]
+}

@@ -1,0 +1,164 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mystetstvo_nemozhlyvoho"
+	group: ""
+	icon: { id: "thaumaturge:thaumonomicon", count: 1 }
+	id: "3533BA7377661FC8"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "64A4A915C254FE73"
+			x: -5.0d
+			y: 0.0d
+			dependencies: []
+			tasks: [{ id: "6F5595CBC1AA0C81", type: "checkmark" }]
+			rewards: [{ id: "73E9AFFA5F808524", type: "xp", xp: 10 }]
+		}
+		{
+			id: "2D2E08DBD3A86A33"
+			x: -3.0d
+			y: -3.0d
+			dependencies: ["64A4A915C254FE73"]
+			tasks: [{ id: "001CC7D9325ADC77", type: "item", item: { id: "ars_nouveau:novice_spell_book", count: 1 }, count: 1L }]
+			rewards: [{ id: "0D62293FEDF049D6", type: "xp", xp: 20 }]
+		}
+		{
+			id: "2E6D6409B7827247"
+			x: -1.0d
+			y: -3.0d
+			dependencies: ["2D2E08DBD3A86A33"]
+			tasks: [{ id: "7E98643F44DF3939", type: "item", item: { id: "ars_nouveau:source_gem", count: 1 }, count: 4L }]
+			rewards: [{ id: "15ACBDB5F12D1CBE", type: "xp", xp: 15 }]
+		}
+		{
+			id: "0F6FE50863364474"
+			x: 1.0d
+			y: -3.0d
+			dependencies: ["2E6D6409B7827247"]
+			tasks: [{ id: "6DA28382DF7AA870", type: "item", item: { id: "ars_nouveau:scribes_table", count: 1 }, count: 1L }]
+			rewards: [{ id: "76525BCF4B36638D", type: "xp", xp: 20 }]
+		}
+		{
+			id: "407CB34A4DD48377"
+			x: 3.0d
+			y: -3.0d
+			dependencies: ["0F6FE50863364474"]
+			tasks: [{ id: "2AF1468FC6E41387", type: "item", item: { id: "ars_nouveau:source_jar", count: 1 }, count: 1L }]
+			rewards: [{ id: "61BBAFB85154A7E0", type: "xp", xp: 15 }]
+		}
+		{
+			id: "00F38459E5E41CF4"
+			x: 5.0d
+			y: -3.0d
+			dependencies: ["407CB34A4DD48377"]
+			tasks: [{ id: "4386D06B7C719DA7", type: "item", item: { id: "ars_nouveau:familiar_starbuncle", count: 1 }, count: 1L }]
+			rewards: [{ id: "69C010D40E06B333", type: "xp", xp: 30 }]
+		}
+		{
+			id: "7FD2ACBA992457AE"
+			x: -3.0d
+			y: -1.0d
+			dependencies: ["64A4A915C254FE73"]
+			tasks: [{ id: "77CAE0293BDBDBE0", type: "item", item: { id: "irons_spellbooks:scroll", count: 1 }, count: 1L }]
+			rewards: [{ id: "702C7A60384E0BA3", type: "xp", xp: 15 }]
+		}
+		{
+			id: "4C3F57051EDF1D89"
+			x: -1.0d
+			y: -1.0d
+			dependencies: ["7FD2ACBA992457AE"]
+			tasks: [{ id: "56A1CAC543648674", type: "item", item: { id: "irons_spellbooks:copper_spell_book", count: 1 }, count: 1L }]
+			rewards: [{ id: "18C7276AD4E5189A", type: "xp", xp: 20 }]
+		}
+		{
+			id: "43A97D3CC5690B53"
+			x: 1.0d
+			y: -1.0d
+			dependencies: ["4C3F57051EDF1D89"]
+			tasks: [{ id: "22B72700AB74E2B5", type: "item", item: { id: "irons_spellbooks:common_ink", count: 1 }, count: 1L }]
+			rewards: [{ id: "59AC5126FE85BDBD", type: "xp", xp: 10 }]
+		}
+		{
+			id: "2FB25F041DFBF2C9"
+			x: 3.0d
+			y: -1.0d
+			dependencies: ["43A97D3CC5690B53"]
+			tasks: [{ id: "502371AECA8C0B5B", type: "item", item: { id: "irons_spellbooks:arcane_essence", count: 1 }, count: 4L }]
+			rewards: [{ id: "19111F55D624CCC9", type: "xp", xp: 15 }]
+		}
+		{
+			id: "6DAAC1B3275FF966"
+			x: 5.0d
+			y: -1.0d
+			dependencies: ["2FB25F041DFBF2C9"]
+			tasks: [{ id: "35D7236CEED33AC0", type: "item", item: { id: "irons_spellbooks:scroll_forge", count: 1 }, count: 1L }]
+			rewards: [{ id: "4383BC0BF817FA46", type: "xp", xp: 25 }]
+		}
+		{
+			id: "76C0031B1A4497D9"
+			x: -3.0d
+			y: 1.0d
+			dependencies: ["64A4A915C254FE73"]
+			tasks: [{ id: "5954109BD5E7EBD9", type: "item", item: { id: "thaumaturge:thaumonomicon", count: 1 }, count: 1L }]
+			rewards: [{ id: "503A42BC62989A36", type: "xp", xp: 15 }]
+		}
+		{
+			id: "03AC678A8FB03432"
+			x: -1.0d
+			y: 1.0d
+			dependencies: ["76C0031B1A4497D9"]
+			tasks: [{ id: "2FE0EC3BF0EDF191", type: "item", item: { id: "thaumaturge:wand", count: 1 }, count: 1L }]
+			rewards: [{ id: "4B3B92C8CB91205F", type: "xp", xp: 20 }]
+		}
+		{
+			id: "3FBB7DFC3DB905B1"
+			x: 1.0d
+			y: 1.0d
+			dependencies: ["03AC678A8FB03432"]
+			tasks: [{ id: "23C1905A2660FED8", type: "item", item: { id: "thaumaturge:focal_manipulator", count: 1 }, count: 1L }]
+			rewards: [{ id: "724EB2E51F72EDCA", type: "xp", xp: 25 }]
+		}
+		{
+			id: "4D8D188482BFD2FB"
+			x: 3.0d
+			y: 1.0d
+			dependencies: ["3FBB7DFC3DB905B1"]
+			tasks: [{ id: "1E2A988172B2081C", type: "item", item: { id: "thaumaturge:focus_1", count: 1 }, count: 1L }]
+			rewards: [{ id: "0383F35474BCE7A7", type: "xp", xp: 30 }]
+		}
+		{
+			id: "7F707D54D144A2FE"
+			x: 5.0d
+			y: 1.0d
+			dependencies: ["4D8D188482BFD2FB"]
+			tasks: [{ id: "17386A2CAE9F40A1", type: "item", item: { id: "thaumaturge:crucible", count: 1 }, count: 1L }]
+			rewards: [{ id: "079C057BB1F72C50", type: "xp", xp: 25 }]
+		}
+		{
+			id: "1CD492AA355EF018"
+			x: -3.0d
+			y: 3.0d
+			dependencies: ["64A4A915C254FE73"]
+			tasks: [{ id: "7559E1399D043774", type: "item", item: { id: "hexalia:mortar_and_pestle", count: 1 }, count: 1L }]
+			rewards: [{ id: "14A18D979B5813D1", type: "xp", xp: 10 }]
+		}
+		{
+			id: "6FFDB89C4D9A2AE9"
+			x: -1.0d
+			y: 3.0d
+			dependencies: ["1CD492AA355EF018"]
+			tasks: [{ id: "311345A64216F96C", type: "item", item: { id: "hexalia:spirit_powder", count: 1 }, count: 1L }]
+			rewards: [{ id: "08CC6ECD365CEF5C", type: "xp", xp: 15 }]
+		}
+		{
+			id: "5D35335EC6C16CE1"
+			x: 1.0d
+			y: 3.0d
+			dependencies: ["6FFDB89C4D9A2AE9"]
+			tasks: [{ id: "6C1713382C8BD20A", type: "item", item: { id: "hexalia:small_cauldron", count: 1 }, count: 1L }]
+			rewards: [{ id: "0A0C7F4D73D51355", type: "xp", xp: 20 }]
+		}
+	]
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Шипіт — стежка до вогнища</title>
+<link rel="icon" href="img/icon.png">
+<meta property="og:title" content="Шипіт">
+<meta property="og:description" content="Модовий Minecraft для своїх. Туманні ліси, руїни, магія — і вогнище, біля якого на тебе чекають.">
+<meta property="og:image" content="img/hero.webp">
+<style>
+  :root { --night: #0b1330; --deep: #060a1c; --navy: #14224a; --gold: #ffd34d; --amber: #ff9d1c; --text: #e9e6dc; --mute: #9aa6c4; }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: var(--text); background: var(--deep); font: 17px/1.6 -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--gold); }
+  .hero { position: relative; min-height: 88vh; display: flex; flex-direction: column; align-items: center; justify-content: flex-end;
+          padding: 0 1.2rem 9vh; text-align: center; background: url(img/hero.webp) center / cover no-repeat; }
+  .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(6,10,28,.15) 0%, rgba(6,10,28,.25) 45%, var(--deep) 100%); }
+  .hero > * { position: relative; z-index: 1; }
+  .logo { width: min(520px, 80vw); image-rendering: pixelated; filter: drop-shadow(0 4px 18px rgba(255,157,28,.35)); }
+  .lead { max-width: 34rem; margin: 1.2rem auto 1.6rem; font: italic 1.2rem/1.5 Georgia, "Times New Roman", serif; color: #f3ecd8; text-shadow: 0 2px 8px rgba(0,0,0,.7); }
+  .btn { display: inline-block; padding: .8rem 1.6rem; border-radius: 6px; background: linear-gradient(#ffd34d, #ff9d1c); color: #2a1600;
+         font-weight: 700; text-decoration: none; box-shadow: 0 3px 8px rgba(0,0,0,.55); }
+  .btn:hover { filter: brightness(1.08); }
+  .small { font-size: .9rem; color: var(--mute); margin-top: .7rem; }
+  main { max-width: 64rem; margin: 0 auto; padding: 2rem 1.2rem 4rem; }
+  h2 { font: 1.7rem Georgia, serif; color: var(--gold); text-align: center; margin: 1rem 0 .3rem; }
+  .sub { text-align: center; color: var(--mute); margin: 0 0 2.2rem; }
+  .before { max-width: 40rem; margin: 0 auto 2.6rem; padding: 1rem 1.3rem; border: 1px solid #24345f; border-radius: 10px; background: rgba(20,34,74,.45); }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
+  .step { background: var(--night); border: 1px solid #24345f; border-radius: 12px; overflow: hidden; }
+  .step img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; }
+  .step div { padding: 1rem 1.2rem 1.3rem; }
+  .n { color: var(--amber); margin-right: .3rem; }
+  .step h3 { font: 1.35rem Georgia, serif; margin: .35rem 0 .5rem; color: #fff3d0; }
+  .step p { margin: .4rem 0; }
+  code { background: #0e1838; padding: .1rem .4rem; border-radius: 4px; color: #ffe7a3; }
+  .notes { max-width: 40rem; margin: 3rem auto 0; color: var(--mute); font-size: .95rem; }
+  .notes p { border-left: 3px solid #3a4f86; padding-left: .9rem; }
+  footer { text-align: center; color: #8a96b8; font-size: .85rem; padding: 0 1rem 2.5rem; }
+  @media (max-width: 820px) { .steps { grid-template-columns: 1fr; } .hero { min-height: 75vh; } }
+</style>
+</head>
+<body>
+<header class="hero">
+  <img class="logo" src="img/logo.png" alt="Шипіт">
+  <p class="lead">Туманні ліси, руїни, що пам'ятають давніх, і магія, яку ще ніхто не розгадав. Вогнище вже горить — бракує лише тебе.</p>
+  <a class="btn" href="Shypit.zip">Завантажити Шипіт</a>
+  <p class="small">Minecraft 1.21.1 з модами · Mac і Windows · близько 5 хвилин</p>
+</header>
+
+<main>
+  <h2>Стежка до вогнища</h2>
+  <p class="sub">Три кроки. Решту ліс зробить сам.</p>
+
+  <div class="before">
+    <b>Спершу:</b> встанови <a href="https://prismlauncher.org/download/">Prism Launcher</a> (Java він поставить сам) і додай у ньому свій акаунт: <b>Accounts → Manage Accounts</b>.
+  </div>
+
+  <div class="steps">
+    <section class="step">
+      <img src="img/krok-1.webp" alt="Вказівник із ліхтарем на роздоріжжі" loading="lazy">
+      <div>
+        <h3><span class="n">1</span> Візьми мапу</h3>
+        <p>Завантаж <a href="Shypit.zip">Shypit.zip</a>. Розпаковувати не треба.</p>
+      </div>
+    </section>
+    <section class="step">
+      <img src="img/krok-2.webp" alt="Кам'яна арка, крізь яку видно світло" loading="lazy">
+      <div>
+        <h3><span class="n">2</span> Пройди крізь арку</h3>
+        <p>У Prism натисни <b>Add Instance → Import</b> і вибери zip. Або просто перетягни його у вікно Prism.</p>
+      </div>
+    </section>
+    <section class="step">
+      <img src="img/krok-3.webp" alt="Хатинка з теплим вікном біля струмка" loading="lazy">
+      <div>
+        <h3><span class="n">3</span> Заходь до хати</h3>
+        <p>Запусти «Шипіт». Першого разу ліс збирає ~350 модів, дай йому кілька хвилин. Сервер уже чекає в <b>Multiplayer</b>.</p>
+        <p>Попросить пароль (<code>/register</code>) — вигадай і запам'ятай: далі <code>/login</code>.</p>
+      </div>
+    </section>
+  </div>
+
+  <div class="notes">
+    <p>Пак оновлюється сам, щоразу при запуску. Графіку гра налаштує під твій комп'ютер; змінити — <b>Options → «Графіка: …»</b>.</p>
+    <p>Мемні звуки вимкнено ресурспаком <i>shypit-no-memes</i>. Хочеш їх чути — вимкни його в Resource Packs.</p>
+    <p>Адреса, якщо знадобиться: <code>45.137.199.244:25571</code></p>
+    <p>Щось не так? Напиши Павлу в <a href="https://t.me/dr_pawlo">Telegram</a> і додай посилання, яке дасть Crash Assistant (кнопка «Upload all»).</p>
+  </div>
+</main>
+<footer>Шипіт · ліс пам'ятає кожного, хто тут був</footer>
+</body>
+</html>

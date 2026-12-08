@@ -1,0 +1,60 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ne_samotni"
+	group: ""
+	icon: { id: "minecraft:cake", count: 1 }
+	id: "5221F0E2D44DBC4E"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "634FBCA99A240046"
+			x: -3.0d
+			y: 0.0d
+			dependencies: []
+			tasks: [{ id: "508A62C71A7A9793", type: "item", item: { id: "minecraft:writable_book", count: 1 }, count: 1L }]
+			rewards: [{ id: "70D4A3854CA95477", type: "xp", xp: 10 }]
+		}
+		{
+			id: "328F64F5FB897CE2"
+			x: -1.0d
+			y: -1.0d
+			dependencies: ["634FBCA99A240046"]
+			tasks: [{ id: "0603E302F77B5414", type: "item", item: { id: "minecraft:name_tag", count: 1 }, count: 1L }]
+			rewards: [{ id: "19F78BFBDEC320E6", type: "xp", xp: 15 }]
+		}
+		{
+			id: "208FAEF3C378C8DE"
+			x: -1.0d
+			y: 1.0d
+			dependencies: ["634FBCA99A240046"]
+			tasks: [{ id: "26048849CB4D6A19", type: "item", item: { id: "minecraft:bell", count: 1 }, count: 1L }]
+			rewards: [{ id: "7963D1ECD36D680A", type: "xp", xp: 15 }]
+		}
+		{
+			id: "122D7591518852DB"
+			x: 1.0d
+			y: 1.0d
+			dependencies: ["208FAEF3C378C8DE"]
+			tasks: [{ id: "6504FFF14CD1A4D2", type: "item", item: { id: "minecraft:jukebox", count: 1 }, count: 1L }]
+			rewards: [{ id: "1A2EA7C8111116A9", type: "xp", xp: 15 }]
+		}
+		{
+			id: "2FE4D6D6E87FA1C0"
+			x: 1.0d
+			y: -1.0d
+			dependencies: ["328F64F5FB897CE2"]
+			tasks: [{ id: "4E420C3FAAA31FC0", type: "item", item: { id: "minecraft:cake", count: 1 }, count: 1L }]
+			rewards: [{ id: "511754BCED8B030D", type: "xp", xp: 20 }]
+		}
+		{
+			id: "77C8EC5A4853834E"
+			x: 3.0d
+			y: 0.0d
+			dependencies: ["2FE4D6D6E87FA1C0", "122D7591518852DB"]
+			tasks: [{ id: "7C1BB6D88A4F634A", type: "item", item: { id: "minecraft:goat_horn", count: 1 }, count: 1L }]
+			rewards: [{ id: "6731942A76491251", type: "xp", xp: 25 }]
+		}
+	]
+}

@@ -1,0 +1,13 @@
+name = "vanutp's Telegram Bridge"
+filename = "tgbridge-0.9.14-neoforge-1.21.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/QI59B2cO/versions/2KVucv5X/tgbridge-0.9.14-neoforge-1.21.jar"
+hash-format = "sha512"
+hash = "e37c72bf1e9a392bc595b17e65b2ba6772467d1d21d88dc41f0f61382620e7fd4a311d009a61c4ab3443880681aa335bdafe524258f1621f14b40b22fbbb61d5"
+
+[update]
+[update.modrinth]
+mod-id = "QI59B2cO"
+version = "2KVucv5X"

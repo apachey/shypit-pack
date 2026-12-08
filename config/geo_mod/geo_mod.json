@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 4,
+  "defaultEmissiveLightLevel": 8,
+  "disabledEntries": [
+    "minecraft:coal_ore",
+    "minecraft:deepslate_coal_ore"
+  ],
+  "namespaceModOverrides": {},
+  "emissiveLightLevels": {
+    "minecraft:amethyst_block": 6,
+    "minecraft:amethyst_cluster": 9,
+    "minecraft:ancient_debris": 11,
+    "minecraft:budding_amethyst": 7,
+    "minecraft:calibrated_sculk_sensor": 6,
+    "minecraft:copper_ore": 6,
+    "minecraft:deepslate_copper_ore": 6,
+    "minecraft:deepslate_diamond_ore": 11,
+    "minecraft:deepslate_emerald_ore": 11,
+    "minecraft:deepslate_gold_ore": 9,
+    "minecraft:deepslate_iron_ore": 6,
+    "minecraft:deepslate_lapis_ore": 9,
+    "minecraft:deepslate_redstone_ore": 9,
+    "minecraft:diamond_ore": 11,
+    "minecraft:emerald_ore": 11,
+    "minecraft:gilded_blackstone": 7,
+    "minecraft:gold_ore": 9,
+    "minecraft:iron_ore": 6,
+    "minecraft:lapis_ore": 9,
+    "minecraft:large_amethyst_bud": 8,
+    "minecraft:medium_amethyst_bud": 7,
+    "minecraft:nether_gold_ore": 7,
+    "minecraft:nether_quartz_ore": 6,
+    "minecraft:redstone_ore": 9,
+    "minecraft:small_amethyst_bud": 6
+  }
+}

@@ -1,0 +1,13 @@
+name = "Cats Don't Care (CDC)"
+filename = "cats-dont-care-1.0.2+1.21.1+neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OihWKxvL/versions/WmayPA3g/cats-dont-care-1.0.2%2B1.21.1%2Bneoforge.jar"
+hash-format = "sha512"
+hash = "4b775c9d9c1e6ac0c6809ae9402d6d0b040c85d915d285cd26ed6acfa9111e0e7cae0f99359d8e7adf876dd48d2d81fa3acb156efe4274e68c594c58a7818343"
+
+[update]
+[update.modrinth]
+mod-id = "OihWKxvL"
+version = "WmayPA3g"

@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "alignPlayerRotation": true,
+  "enableSingleplayer": true,
+  "enableMultiplayer": true,
+  "captureResolution": "STANDARD",
+  "filterMode": "BLOCK_LIST",
+  "filteredWorlds": []
+}

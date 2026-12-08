@@ -1,0 +1,84 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "dim_sered_lisiv"
+	group: ""
+	icon: { id: "minecraft:oak_sapling", count: 1 }
+	id: "153157E6C73BC379"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1AE0F7F3D6980803"
+			x: -4.0d
+			y: 0.0d
+			dependencies: []
+			tasks: [{ id: "1609CA6FFA0D9177", type: "item", item: { id: "minecraft:campfire", count: 1 }, count: 1L }]
+			rewards: [{ id: "6A54C835C0621246", type: "xp", xp: 10 }]
+		}
+		{
+			id: "27D3DE53B171309A"
+			x: -2.0d
+			y: -1.0d
+			dependencies: ["1AE0F7F3D6980803"]
+			tasks: [{ id: "2471F1AECF8106BC", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 16L }]
+			rewards: [{ id: "2D211CE03038990D", type: "xp", xp: 10 }]
+		}
+		{
+			id: "577B2E394E88C26C"
+			x: -2.0d
+			y: 1.0d
+			dependencies: ["1AE0F7F3D6980803"]
+			tasks: [{ id: "53BE8817911C99BF", type: "item", item: { id: "minecraft:white_bed", count: 1 }, count: 1L }]
+			rewards: [{ id: "7D341E20A9461594", type: "xp", xp: 10 }]
+		}
+		{
+			id: "796A26AA7AA46929"
+			x: 0.0d
+			y: 1.0d
+			dependencies: ["577B2E394E88C26C"]
+			tasks: [{ id: "083F906A91627FFF", type: "item", item: { id: "farmersdelight:cooking_pot", count: 1 }, count: 1L }]
+			rewards: [{ id: "59B16E23290EC8DB", type: "xp", xp: 15 }]
+		}
+		{
+			id: "556489A429938FD4"
+			x: 0.0d
+			y: -1.0d
+			dependencies: ["27D3DE53B171309A"]
+			tasks: [{ id: "5D42C00C7A6AE680", type: "item", item: { id: "handcrafted:oak_table", count: 1 }, count: 1L }]
+			rewards: [{ id: "25A0B7E02CCB702C", type: "xp", xp: 15 }]
+		}
+		{
+			id: "01728D78D80C9F7E"
+			x: 2.0d
+			y: -1.0d
+			dependencies: ["556489A429938FD4"]
+			tasks: [{ id: "00A9321DB300FD8E", type: "item", item: { id: "travelersbackpack:standard", count: 1 }, count: 1L }]
+			rewards: [{ id: "669C1139EE1C8A41", type: "xp", xp: 20 }]
+		}
+		{
+			id: "4B44304F44D51731"
+			x: 2.0d
+			y: 1.0d
+			dependencies: ["796A26AA7AA46929"]
+			tasks: [{ id: "7418598164F3FC31", type: "item", item: { id: "waystones:twinbound_feather", count: 1 }, count: 1L }]
+			rewards: [{ id: "23B0485110CC815A", type: "xp", xp: 20 }]
+		}
+		{
+			id: "3956AC773EE70973"
+			x: 4.0d
+			y: 1.0d
+			dependencies: ["4B44304F44D51731"]
+			tasks: [{ id: "579E90F9BD94C290", type: "item", item: { id: "waystones:epitaph", count: 1 }, count: 1L }]
+			rewards: [{ id: "0977BF2FD7DD6E60", type: "xp", xp: 20 }]
+		}
+		{
+			id: "58632D64EB378C55"
+			x: 4.0d
+			y: -1.0d
+			dependencies: ["01728D78D80C9F7E"]
+			tasks: [{ id: "016C75CF56F2A150", type: "item", item: { id: "waystones:blue_sharestone", count: 1 }, count: 1L }]
+			rewards: [{ id: "5FD3FDB04A0BA269", type: "xp", xp: 30 }]
+		}
+	]
+}

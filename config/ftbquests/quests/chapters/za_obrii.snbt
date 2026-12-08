@@ -1,0 +1,68 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "za_obrii"
+	group: ""
+	icon: { id: "explorerscompass:explorerscompass", count: 1 }
+	id: "504056BDF1648FD9"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "354332E089F1CAE8"
+			x: -3.0d
+			y: 0.0d
+			dependencies: []
+			tasks: [{ id: "65E1D6A888CDC66A", type: "item", item: { id: "minecraft:filled_map", count: 1 }, count: 1L }]
+			rewards: [{ id: "1CCEF0897D3A7FEA", type: "xp", xp: 10 }]
+		}
+		{
+			id: "2D504EFCF0462A28"
+			x: -1.0d
+			y: -1.0d
+			dependencies: ["354332E089F1CAE8"]
+			tasks: [{ id: "693432184BBC58A7", type: "item", item: { id: "via_romana:charting_map", count: 1 }, count: 1L }]
+			rewards: [{ id: "7E227587ED762943", type: "xp", xp: 15 }]
+		}
+		{
+			id: "170E582FEC955DC1"
+			x: -1.0d
+			y: 1.0d
+			dependencies: ["354332E089F1CAE8"]
+			tasks: [{ id: "0DD56A83FB25B78C", type: "item", item: { id: "naturescompass:naturescompass", count: 1 }, count: 1L }]
+			rewards: [{ id: "0C408B178191FD17", type: "xp", xp: 15 }]
+		}
+		{
+			id: "758F5A55753967E1"
+			x: 1.0d
+			y: 1.0d
+			dependencies: ["170E582FEC955DC1"]
+			tasks: [{ id: "0806EEEAD55583E2", type: "item", item: { id: "explorerscompass:explorerscompass", count: 1 }, count: 1L }]
+			rewards: [{ id: "147D98B51708BD97", type: "xp", xp: 20 }]
+		}
+		{
+			id: "7655D3B8D7325A8E"
+			x: 1.0d
+			y: -1.0d
+			dependencies: ["2D504EFCF0462A28"]
+			tasks: [{ id: "594E330FE8DF09FE", type: "item", item: { id: "vc_gliders:paraglider_wood", count: 1 }, count: 1L }]
+			rewards: [{ id: "77D55DCDC38E9FF5", type: "xp", xp: 20 }]
+		}
+		{
+			id: "6C5A79449500ECAD"
+			x: 3.0d
+			y: 1.0d
+			dependencies: ["758F5A55753967E1"]
+			tasks: [{ id: "60EEF18EF4CD3DA3", type: "item", item: { id: "smallships:oak_cog", count: 1 }, count: 1L }]
+			rewards: [{ id: "5BE05516F467F58A", type: "xp", xp: 25 }]
+		}
+		{
+			id: "4214E6E601A10A98"
+			x: 3.0d
+			y: -1.0d
+			dependencies: ["7655D3B8D7325A8E"]
+			tasks: [{ id: "2D3798063E765032", type: "item", item: { id: "immersive_aircraft:airship", count: 1 }, count: 1L }]
+			rewards: [{ id: "0CBB29482C546FF1", type: "xp", xp: 40 }]
+		}
+	]
+}

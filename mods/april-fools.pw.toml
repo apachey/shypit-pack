@@ -1,0 +1,13 @@
+name = "April Fools"
+filename = "aprilfools-1.21.1-2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Pgepow0I/versions/qxrJBboa/aprilfools-1.21.1-2.1.jar"
+hash-format = "sha512"
+hash = "cc0c9b48e46de12a2e126a8ae82425aed4cad7c1394752a8916197634f8b85d3f233657645ffefe80d2b26a4fc6b1d5367faae9d663b9ddfaca920ce12735882"
+
+[update]
+[update.modrinth]
+mod-id = "Pgepow0I"
+version = "qxrJBboa"
