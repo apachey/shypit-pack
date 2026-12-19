@@ -1,0 +1,13 @@
+name = "Force and Guile"
+filename = "force_and_guile-1.0.8.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/JVOOxkaE/versions/ZZZqQWNY/force_and_guile-1.0.8.jar"
+hash-format = "sha512"
+hash = "a34497c8e6733269e732b74f7c32f09170abde39a3fd7fe12212018802d6cd1804457117dc67f6f2ba1a3ff9753f7b92d4cf4c62b3f5b4e89be92bf12c7d98f3"
+
+[update]
+[update.modrinth]
+mod-id = "JVOOxkaE"
+version = "ZZZqQWNY"

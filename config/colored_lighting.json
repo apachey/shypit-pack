@@ -1,0 +1,6546 @@
+{
+  "enabled": true,
+  "scanRadius": 96,
+  "blockLights": {
+    "minecraft:redstone_torch": {
+      "enabled": true,
+      "color": 16718362,
+      "radius": 7.0,
+      "intensity": 0.5
+    },
+    "minecraft:sea_lantern": {
+      "enabled": true,
+      "color": 5636092,
+      "radius": 15.0,
+      "intensity": 0.5
+    },
+    "minecraft:verdant_froglight": {
+      "enabled": true,
+      "color": 10551104,
+      "radius": 15.0,
+      "intensity": 0.25
+    },
+    "minecraft:pearlescent_froglight": {
+      "enabled": true,
+      "color": 16728319,
+      "radius": 15.0,
+      "intensity": 0.25
+    },
+    "minecraft:ochre_froglight": {
+      "enabled": true,
+      "color": 16765517,
+      "radius": 15.0,
+      "intensity": 0.25
+    },
+    "minecraft:shroomlight": {
+      "enabled": true,
+      "color": 16755285,
+      "radius": 15.0,
+      "intensity": 0.5
+    },
+    "minecraft:glow_lichen": {
+      "enabled": true,
+      "color": 15531942,
+      "radius": 7.0,
+      "intensity": 0.5
+    },
+    "minecraft:soul_lantern": {
+      "enabled": true,
+      "color": 5636095,
+      "radius": 10.0,
+      "intensity": 0.75
+    },
+    "minecraft:waxed_oxidized_copper_lantern": {
+      "enabled": true,
+      "color": 10288981,
+      "radius": 15.0,
+      "intensity": 0.30000000000000004
+    },
+    "minecraft:waxed_exposed_copper_lantern": {
+      "enabled": true,
+      "color": 10288981,
+      "radius": 15.0,
+      "intensity": 0.30000000000000004
+    },
+    "minecraft:waxed_copper_lantern": {
+      "enabled": true,
+      "color": 10288981,
+      "radius": 15.0,
+      "intensity": 0.30000000000000004
+    },
+    "minecraft:oxidized_copper_lantern": {
+      "enabled": true,
+      "color": 10288981,
+      "radius": 15.0,
+      "intensity": 0.35000000000000003
+    },
+    "minecraft:exposed_copper_lantern": {
+      "enabled": true,
+      "color": 10288981,
+      "radius": 15.0,
+      "intensity": 0.35000000000000003
+    },
+    "minecraft:copper_lantern": {
+      "enabled": true,
+      "color": 10288981,
+      "radius": 15.0,
+      "intensity": 0.35000000000000003
+    },
+    "minecraft:waxed_weathered_copper_lantern": {
+      "enabled": true,
+      "color": 10288981,
+      "radius": 15.0,
+      "intensity": 0.35000000000000003
+    },
+    "minecraft:weathered_copper_lantern": {
+      "enabled": true,
+      "color": 10288981,
+      "radius": 15.0,
+      "intensity": 0.35000000000000003
+    },
+    "minecraft:amethyst_cluster": {
+      "enabled": true,
+      "color": 13992191,
+      "radius": 5.0,
+      "intensity": 1.5
+    },
+    "minecraft:large_amethyst_bud": {
+      "enabled": true,
+      "color": 13926655,
+      "radius": 4.0,
+      "intensity": 1.5
+    },
+    "minecraft:medium_amethyst_bud": {
+      "enabled": true,
+      "color": 13992191,
+      "radius": 2.0,
+      "intensity": 1.5
+    },
+    "minecraft:small_amethyst_bud": {
+      "enabled": true,
+      "color": 13992191,
+      "radius": 1.0,
+      "intensity": 1.5
+    },
+    "minecraft:soul_campfire": {
+      "enabled": true,
+      "color": 5636095,
+      "radius": 10.0,
+      "intensity": 0.75
+    },
+    "minecraft:soul_torch": {
+      "enabled": true,
+      "color": 5636095,
+      "radius": 10.0,
+      "intensity": 0.75
+    },
+    "minecraft:crying_obsidian": {
+      "enabled": true,
+      "color": 8388863,
+      "radius": 10.0,
+      "intensity": 0.1
+    },
+    "minecraft:torchflower": {
+      "enabled": true,
+      "color": 16756542,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "minecraft:torch": {
+      "enabled": true,
+      "color": 16751173,
+      "radius": 10.0,
+      "intensity": 0.45
+    },
+    "minecraft:wall_torch": {
+      "enabled": true,
+      "color": 16751173,
+      "radius": 10.0,
+      "intensity": 0.45
+    },
+    "minecraft:fire": {
+      "enabled": true,
+      "color": 16751173,
+      "radius": 9.0,
+      "intensity": 0.45
+    },
+    "minecraft:soul_fire": {
+      "enabled": true,
+      "color": 9370623,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "minecraft:furnace": {
+      "enabled": true,
+      "color": 16768394,
+      "radius": 10.0,
+      "intensity": 0.42
+    },
+    "minecraft:redstone_ore": {
+      "enabled": true,
+      "color": 16739436,
+      "radius": 7.0,
+      "intensity": 0.35
+    },
+    "minecraft:deepslate_redstone_ore": {
+      "enabled": true,
+      "color": 16735067,
+      "radius": 7.0,
+      "intensity": 0.35
+    },
+    "minecraft:redstone_wall_torch": {
+      "enabled": true,
+      "color": 16733972,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "minecraft:soul_wall_torch": {
+      "enabled": true,
+      "color": 9895914,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "minecraft:glowstone": {
+      "enabled": true,
+      "color": 16766346,
+      "radius": 12.0,
+      "intensity": 0.35
+    },
+    "minecraft:nether_portal": {
+      "enabled": true,
+      "color": 8586495,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "minecraft:jack_o_lantern": {
+      "enabled": true,
+      "color": 16751173,
+      "radius": 10.0,
+      "intensity": 0.45
+    },
+    "minecraft:enchanting_table": {
+      "enabled": true,
+      "color": 9921535,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "minecraft:redstone_lamp": {
+      "enabled": true,
+      "color": 16759659,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "minecraft:ender_chest": {
+      "enabled": true,
+      "color": 9921535,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "minecraft:beacon": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "minecraft:potted_torchflower": {
+      "enabled": true,
+      "color": 16743512,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "minecraft:end_rod": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "minecraft:torchflower_crop": {
+      "enabled": true,
+      "color": 3211176,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "minecraft:sea_pickle": {
+      "enabled": true,
+      "color": 14942058,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "minecraft:conduit": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "minecraft:smoker": {
+      "enabled": true,
+      "color": 16760420,
+      "radius": 10.0,
+      "intensity": 0.42
+    },
+    "minecraft:blast_furnace": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 10.0,
+      "intensity": 0.42
+    },
+    "minecraft:lantern": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.55
+    },
+    "minecraft:campfire": {
+      "enabled": true,
+      "color": 16751173,
+      "radius": 12.0,
+      "intensity": 0.6
+    },
+    "minecraft:respawn_anchor": {
+      "enabled": true,
+      "color": 9187839,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "minecraft:candle": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "minecraft:white_candle": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "minecraft:orange_candle": {
+      "enabled": true,
+      "color": 16753226,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "minecraft:magenta_candle": {
+      "enabled": true,
+      "color": 15757536,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "minecraft:light_blue_candle": {
+      "enabled": true,
+      "color": 9226495,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "minecraft:yellow_candle": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "minecraft:lime_candle": {
+      "enabled": true,
+      "color": 11071584,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "minecraft:pink_candle": {
+      "enabled": true,
+      "color": 16752840,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "minecraft:gray_candle": {
+      "enabled": true,
+      "color": 13156532,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "minecraft:light_gray_candle": {
+      "enabled": true,
+      "color": 14735564,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "minecraft:cyan_candle": {
+      "enabled": true,
+      "color": 6349024,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "minecraft:purple_candle": {
+      "enabled": true,
+      "color": 11563248,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "minecraft:blue_candle": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "minecraft:brown_candle": {
+      "enabled": true,
+      "color": 14721120,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "minecraft:green_candle": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "minecraft:red_candle": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "minecraft:black_candle": {
+      "enabled": true,
+      "color": 10521720,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "minecraft:copper_bulb": {
+      "enabled": true,
+      "color": 16765837,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "minecraft:exposed_copper_bulb": {
+      "enabled": true,
+      "color": 16759391,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "minecraft:weathered_copper_bulb": {
+      "enabled": true,
+      "color": 16758340,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "minecraft:waxed_copper_bulb": {
+      "enabled": true,
+      "color": 16765837,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "minecraft:waxed_exposed_copper_bulb": {
+      "enabled": true,
+      "color": 16759391,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "minecraft:waxed_weathered_copper_bulb": {
+      "enabled": true,
+      "color": 16758340,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "minecraft:cave_vines": {
+      "enabled": true,
+      "color": 12648249,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "minecraft:cave_vines_plant": {
+      "enabled": true,
+      "color": 12320580,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "minecraft:trial_spawner": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "minecraft:vault": {
+      "enabled": true,
+      "color": 16767921,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "fairylights:fairy_light": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "fairylights:paper_lantern": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "fairylights:orb_lantern": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "fairylights:flower_light": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "fairylights:candle_lantern_light": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "fairylights:jack_o_lantern": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "fairylights:skull_light": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "fairylights:ghost_light": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "fairylights:spider_light": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "fairylights:witch_light": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "fairylights:snowflake_light": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "fairylights:heart_light": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "fairylights:moon_light": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "fairylights:star_light": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "fairylights:icicle_lights": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "fairylights:meteor_light": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "fairylights:candle_lantern": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "fairylights:oil_lantern": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "fairylights:incandescent_light": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "yungscavebiomes:rare_ice": {
+      "enabled": true,
+      "color": 11990527,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "yungscavebiomes:frost_lily": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "spelunkery:calcite_redstone_ore": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 7.0,
+      "intensity": 0.35
+    },
+    "spelunkery:granite_redstone_ore": {
+      "enabled": true,
+      "color": 16738135,
+      "radius": 7.0,
+      "intensity": 0.35
+    },
+    "spelunkery:andesite_redstone_ore": {
+      "enabled": true,
+      "color": 16749711,
+      "radius": 7.0,
+      "intensity": 0.35
+    },
+    "spelunkery:diorite_redstone_ore": {
+      "enabled": true,
+      "color": 16759996,
+      "radius": 7.0,
+      "intensity": 0.35
+    },
+    "spelunkery:tuff_redstone_ore": {
+      "enabled": true,
+      "color": 16740456,
+      "radius": 7.0,
+      "intensity": 0.35
+    },
+    "spelunkery:rough_cinnabar_block": {
+      "enabled": true,
+      "color": 16724530,
+      "radius": 7.0,
+      "intensity": 0.35
+    },
+    "spelunkery:salt_lamp": {
+      "enabled": true,
+      "color": 16764097,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "spelunkery:carved_nephrite": {
+      "enabled": true,
+      "color": 4652909,
+      "radius": 5.0,
+      "intensity": 0.3
+    },
+    "spelunkery:glowstick": {
+      "enabled": true,
+      "color": 5439428,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "spelunkery:red_glowstick": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "spelunkery:orange_glowstick": {
+      "enabled": true,
+      "color": 16753226,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "spelunkery:yellow_glowstick": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "spelunkery:lime_glowstick": {
+      "enabled": true,
+      "color": 11071584,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "spelunkery:green_glowstick": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "spelunkery:cyan_glowstick": {
+      "enabled": true,
+      "color": 6349024,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "spelunkery:light_blue_glowstick": {
+      "enabled": true,
+      "color": 9226495,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "spelunkery:blue_glowstick": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "spelunkery:purple_glowstick": {
+      "enabled": true,
+      "color": 11563248,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "spelunkery:magenta_glowstick": {
+      "enabled": true,
+      "color": 15757536,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "spelunkery:pink_glowstick": {
+      "enabled": true,
+      "color": 16752840,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "spelunkery:brown_glowstick": {
+      "enabled": true,
+      "color": 14721120,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "spelunkery:black_glowstick": {
+      "enabled": true,
+      "color": 10521720,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "spelunkery:white_glowstick": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "spelunkery:gray_glowstick": {
+      "enabled": true,
+      "color": 13156532,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "spelunkery:light_gray_glowstick": {
+      "enabled": true,
+      "color": 14735564,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "exposure:flash": {
+      "enabled": true,
+      "color": 16765080,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:lumisene": {
+      "enabled": true,
+      "color": 16767922,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:safe": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:cage": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:jar": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:sconce": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "supplementaries:sconce_wall": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "supplementaries:sconce_soul": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "supplementaries:sconce_wall_soul": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "supplementaries:sconce_green": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "supplementaries:sconce_wall_green": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "supplementaries:sconce_lever": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "supplementaries:candle_holder": {
+      "enabled": true,
+      "color": 11654399,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:candle_holder_white": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:candle_holder_light_gray": {
+      "enabled": true,
+      "color": 14735564,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:candle_holder_gray": {
+      "enabled": true,
+      "color": 13156532,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:candle_holder_black": {
+      "enabled": true,
+      "color": 10521720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:candle_holder_brown": {
+      "enabled": true,
+      "color": 14721120,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:candle_holder_red": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:candle_holder_orange": {
+      "enabled": true,
+      "color": 16753226,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:candle_holder_yellow": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:candle_holder_lime": {
+      "enabled": true,
+      "color": 11071584,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:candle_holder_green": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:candle_holder_cyan": {
+      "enabled": true,
+      "color": 6349024,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:candle_holder_light_blue": {
+      "enabled": true,
+      "color": 9226495,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:candle_holder_blue": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:candle_holder_purple": {
+      "enabled": true,
+      "color": 11563248,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:candle_holder_magenta": {
+      "enabled": true,
+      "color": 15757536,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:candle_holder_pink": {
+      "enabled": true,
+      "color": 16752840,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:goblet": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:hourglass": {
+      "enabled": true,
+      "color": 16769919,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:redstone_illuminator": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:crystal_display": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 5.0,
+      "intensity": 0.3
+    },
+    "supplementaries:faucet": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "supplementaries:netherite_trapdoor": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:block_generator": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "supplementaries:blaze_rod": {
+      "enabled": true,
+      "color": 16771397,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "supplementaries:timber_frame": {
+      "enabled": true,
+      "color": 16759902,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:timber_brace": {
+      "enabled": true,
+      "color": 16759902,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:timber_cross_brace": {
+      "enabled": true,
+      "color": 16759902,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:stone_lamp": {
+      "enabled": true,
+      "color": 16772274,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:blackstone_lamp": {
+      "enabled": true,
+      "color": 5699583,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:deepslate_lamp": {
+      "enabled": true,
+      "color": 16761464,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:end_stone_lamp": {
+      "enabled": true,
+      "color": 16764100,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:redstone_lantern": {
+      "enabled": true,
+      "color": 16736073,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "supplementaries:flower_box": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:statue": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "supplementaries:fire_pit": {
+      "enabled": true,
+      "color": 16769977,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "supplementaries:copper_sconce": {
+      "enabled": true,
+      "color": 16748890,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "supplementaries:copper_wall_sconce": {
+      "enabled": true,
+      "color": 16748890,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "supplementaries:waxed_copper_sconce": {
+      "enabled": true,
+      "color": 16748890,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "supplementaries:waxed_copper_wall_sconce": {
+      "enabled": true,
+      "color": 16748890,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "supplementaries:exposed_copper_sconce": {
+      "enabled": true,
+      "color": 16761991,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "supplementaries:exposed_copper_wall_sconce": {
+      "enabled": true,
+      "color": 16761991,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "supplementaries:waxed_exposed_copper_sconce": {
+      "enabled": true,
+      "color": 16761991,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "supplementaries:waxed_exposed_copper_wall_sconce": {
+      "enabled": true,
+      "color": 16761991,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "supplementaries:weathered_copper_sconce": {
+      "enabled": true,
+      "color": 11534227,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "supplementaries:weathered_copper_wall_sconce": {
+      "enabled": true,
+      "color": 11534227,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "supplementaries:waxed_weathered_copper_sconce": {
+      "enabled": true,
+      "color": 11534227,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "supplementaries:waxed_weathered_copper_wall_sconce": {
+      "enabled": true,
+      "color": 11534227,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "supplementaries:oxidized_copper_sconce": {
+      "enabled": true,
+      "color": 7864247,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "supplementaries:oxidized_copper_wall_sconce": {
+      "enabled": true,
+      "color": 7864247,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "supplementaries:waxed_oxidized_copper_sconce": {
+      "enabled": true,
+      "color": 7864247,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "supplementaries:waxed_oxidized_copper_wall_sconce": {
+      "enabled": true,
+      "color": 7864247,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "quark:stone_lamp": {
+      "enabled": true,
+      "color": 16764980,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "quark:stone_brick_lamp": {
+      "enabled": true,
+      "color": 16764980,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "quark:glowberry_sack": {
+      "enabled": true,
+      "color": 16761479,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "quark:blaze_lantern": {
+      "enabled": true,
+      "color": 16774539,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "quark:red_corundum": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:waxed_red_corundum": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:red_corundum_pane": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:red_corundum_cluster": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:orange_corundum": {
+      "enabled": true,
+      "color": 16753226,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:waxed_orange_corundum": {
+      "enabled": true,
+      "color": 16753226,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:orange_corundum_pane": {
+      "enabled": true,
+      "color": 16753226,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:orange_corundum_cluster": {
+      "enabled": true,
+      "color": 16753226,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:yellow_corundum": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:waxed_yellow_corundum": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:yellow_corundum_pane": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:yellow_corundum_cluster": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:green_corundum": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:waxed_green_corundum": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:green_corundum_pane": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:green_corundum_cluster": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:blue_corundum": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:waxed_blue_corundum": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:blue_corundum_pane": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:blue_corundum_cluster": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:indigo_corundum": {
+      "enabled": true,
+      "color": 6983167,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:waxed_indigo_corundum": {
+      "enabled": true,
+      "color": 6983167,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:indigo_corundum_pane": {
+      "enabled": true,
+      "color": 6983167,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:indigo_corundum_cluster": {
+      "enabled": true,
+      "color": 8034815,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:violet_corundum": {
+      "enabled": true,
+      "color": 16734633,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:waxed_violet_corundum": {
+      "enabled": true,
+      "color": 16734633,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:violet_corundum_pane": {
+      "enabled": true,
+      "color": 16734633,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:violet_corundum_cluster": {
+      "enabled": true,
+      "color": 16741033,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:white_corundum": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:waxed_white_corundum": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:white_corundum_pane": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:white_corundum_cluster": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:black_corundum": {
+      "enabled": true,
+      "color": 10521720,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:waxed_black_corundum": {
+      "enabled": true,
+      "color": 10521720,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:black_corundum_pane": {
+      "enabled": true,
+      "color": 10521720,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:black_corundum_cluster": {
+      "enabled": true,
+      "color": 10521720,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "quark:duskbound_lantern": {
+      "enabled": true,
+      "color": 13486079,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "quark:glow_shroom": {
+      "enabled": true,
+      "color": 10551253,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "quark:glow_shroom_block": {
+      "enabled": true,
+      "color": 11010003,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "quark:glow_lichen_growth": {
+      "enabled": true,
+      "color": 14614473,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "quark:potted_glow_lichen_growth": {
+      "enabled": true,
+      "color": 16743512,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "quark:potted_glow_shroom": {
+      "enabled": true,
+      "color": 16743512,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "quark:grate": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "quark:paper_lantern": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "quark:paper_lantern_sakura": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "quark:matrix_enchanter": {
+      "enabled": true,
+      "color": 9921535,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "quark:potted_cave_vines": {
+      "enabled": true,
+      "color": 16743512,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "quark:red_crystal_lamp": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "quark:orange_crystal_lamp": {
+      "enabled": true,
+      "color": 16753226,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "quark:yellow_crystal_lamp": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "quark:green_crystal_lamp": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "quark:blue_crystal_lamp": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "quark:indigo_crystal_lamp": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "quark:violet_crystal_lamp": {
+      "enabled": true,
+      "color": 16752870,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "quark:white_crystal_lamp": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "quark:black_crystal_lamp": {
+      "enabled": true,
+      "color": 10521720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "quark:myalite_crystal": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "quark:deepslate_furnace": {
+      "enabled": true,
+      "color": 16763984,
+      "radius": 10.0,
+      "intensity": 0.42
+    },
+    "quark:blackstone_furnace": {
+      "enabled": true,
+      "color": 16762198,
+      "radius": 10.0,
+      "intensity": 0.42
+    },
+    "eternal_starlight:torreya_vines": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:torreya_campfire": {
+      "enabled": true,
+      "color": 16748450,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:algaleaves": {
+      "enabled": true,
+      "color": 16770442,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "eternal_starlight:glowing_grimstone": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "eternal_starlight:glowing_voidstone": {
+      "enabled": true,
+      "color": 10655999,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "eternal_starlight:eternal_ice_lantern": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:haze_ice_lantern": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:starcore_block": {
+      "enabled": true,
+      "color": 16747821,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "eternal_starlight:blazing_starcore_block": {
+      "enabled": true,
+      "color": 16753987,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "eternal_starlight:starcore_light": {
+      "enabled": true,
+      "color": 16765288,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:grimstone_starcore_ore": {
+      "enabled": true,
+      "color": 16757942,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "eternal_starlight:abyssal_fire": {
+      "enabled": true,
+      "color": 14755071,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "eternal_starlight:glowing_nightfall_mud": {
+      "enabled": true,
+      "color": 16748412,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:glowing_mossy_dusted_gravel": {
+      "enabled": true,
+      "color": 16769195,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:starlight_flower": {
+      "enabled": true,
+      "color": 10347775,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:potted_starlight_flower": {
+      "enabled": true,
+      "color": 16743512,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:starlight_torchflower": {
+      "enabled": true,
+      "color": 16757183,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:potted_starlight_torchflower": {
+      "enabled": true,
+      "color": 16743512,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:glowing_night_sprouts": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:small_glowing_night_sprouts": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:glowing_lunar_grass": {
+      "enabled": true,
+      "color": 11590399,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:glowing_crescent_grass": {
+      "enabled": true,
+      "color": 10733567,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:potted_glowing_crescent_grass": {
+      "enabled": true,
+      "color": 16743512,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:glowing_parasol_grass": {
+      "enabled": true,
+      "color": 10076159,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:potted_glowing_parasol_grass": {
+      "enabled": true,
+      "color": 16743512,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:glowing_lunar_bush": {
+      "enabled": true,
+      "color": 9345535,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:tall_glowing_crescent_grass": {
+      "enabled": true,
+      "color": 8881919,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:lunar_reed": {
+      "enabled": true,
+      "color": 9282047,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:moonlight_bush": {
+      "enabled": true,
+      "color": 7722239,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:glintgrass": {
+      "enabled": true,
+      "color": 7110143,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "eternal_starlight:glowing_mushroom": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:potted_glowing_mushroom": {
+      "enabled": true,
+      "color": 16743512,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:glowing_mushroom_block": {
+      "enabled": true,
+      "color": 12960767,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:shining_mushroom": {
+      "enabled": true,
+      "color": 16729985,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:potted_shining_mushroom": {
+      "enabled": true,
+      "color": 16743512,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:shining_mushroom_block": {
+      "enabled": true,
+      "color": 16727691,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:berries_vines": {
+      "enabled": true,
+      "color": 5222399,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "eternal_starlight:berries_vines_plant": {
+      "enabled": true,
+      "color": 5288447,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "eternal_starlight:cave_moss": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "eternal_starlight:cave_moss_plant": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "eternal_starlight:cave_moss_vein": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "eternal_starlight:fantafern": {
+      "enabled": true,
+      "color": 14323711,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:potted_fantafern": {
+      "enabled": true,
+      "color": 16743512,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:fantagrass": {
+      "enabled": true,
+      "color": 12488959,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:amaramber_grass": {
+      "enabled": true,
+      "color": 16766070,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:potted_amaramber_grass": {
+      "enabled": true,
+      "color": 16743512,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:amaramber_grass_bush": {
+      "enabled": true,
+      "color": 16765557,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:gloomcandle_root": {
+      "enabled": true,
+      "color": 12844979,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "eternal_starlight:red_starlight_crystal_block": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "eternal_starlight:blue_starlight_crystal_block": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "eternal_starlight:red_starlight_crystal_cluster": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "eternal_starlight:blue_starlight_crystal_cluster": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "eternal_starlight:red_starlight_crystal_lantern": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:blue_starlight_crystal_lantern": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:lunaris_cactus_fruit_lantern": {
+      "enabled": true,
+      "color": 13936383,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:blooming_red_starlight_crystal_cluster": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "eternal_starlight:blooming_blue_starlight_crystal_cluster": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "eternal_starlight:red_crystal_moss_carpet": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "eternal_starlight:blue_crystal_moss_carpet": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "eternal_starlight:fire_orchid": {
+      "enabled": true,
+      "color": 16711739,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:potted_fire_orchid": {
+      "enabled": true,
+      "color": 16743512,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:starlit_lily_pad": {
+      "enabled": true,
+      "color": 10944511,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:abyssal_kelp": {
+      "enabled": true,
+      "color": 13595135,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "eternal_starlight:abyssal_kelp_plant": {
+      "enabled": true,
+      "color": 12873471,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "eternal_starlight:orbflora": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "eternal_starlight:orbflora_light": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:sea_rosa": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "eternal_starlight:wick_grass": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "eternal_starlight:lumenstem": {
+      "enabled": true,
+      "color": 16383803,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "eternal_starlight:lumenstem_plant": {
+      "enabled": true,
+      "color": 16768137,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "eternal_starlight:marimold": {
+      "enabled": true,
+      "color": 15597350,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "eternal_starlight:marimold_block": {
+      "enabled": true,
+      "color": 15859496,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "eternal_starlight:circulush": {
+      "enabled": true,
+      "color": 16767881,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "eternal_starlight:stonett": {
+      "enabled": true,
+      "color": 16764549,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "eternal_starlight:luminis": {
+      "enabled": true,
+      "color": 16773456,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "eternal_starlight:glowlis": {
+      "enabled": true,
+      "color": 16766569,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "eternal_starlight:gloreed": {
+      "enabled": true,
+      "color": 16449419,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "eternal_starlight:glimmerfly_bush": {
+      "enabled": true,
+      "color": 16743867,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "eternal_starlight:sacred_starlight_flower": {
+      "enabled": true,
+      "color": 16774554,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:potted_sacred_starlight_flower": {
+      "enabled": true,
+      "color": 16743512,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:sacred_lanternvine": {
+      "enabled": true,
+      "color": 16771500,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:hanging_sacred_lanternvine": {
+      "enabled": true,
+      "color": 16771500,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:raw_flowglaze": {
+      "enabled": true,
+      "color": 9175000,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "eternal_starlight:flowglaze": {
+      "enabled": true,
+      "color": 10805759,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "eternal_starlight:flowglaze_pane": {
+      "enabled": true,
+      "color": 10805759,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "eternal_starlight:amaramber_lantern": {
+      "enabled": true,
+      "color": 16745378,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:amaramber_candle": {
+      "enabled": true,
+      "color": 16769665,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "eternal_starlight:amaramber_fire": {
+      "enabled": true,
+      "color": 16768149,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:ether": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:grimstone_redstone_ore": {
+      "enabled": true,
+      "color": 16737650,
+      "radius": 7.0,
+      "intensity": 0.35
+    },
+    "eternal_starlight:voidstone_redstone_ore": {
+      "enabled": true,
+      "color": 16731748,
+      "radius": 7.0,
+      "intensity": 0.35
+    },
+    "eternal_starlight:golem_steel_pillar": {
+      "enabled": true,
+      "color": 4060415,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "eternal_starlight:waxed_golem_steel_pillar": {
+      "enabled": true,
+      "color": 4060415,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "eternal_starlight:oxidized_golem_steel_pillar": {
+      "enabled": true,
+      "color": 2290943,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "eternal_starlight:energy_transmitter": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "eternal_starlight:accumulator": {
+      "enabled": true,
+      "color": 16742766,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:mechanical_spawner": {
+      "enabled": true,
+      "color": 7651071,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:dusk_glass": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "eternal_starlight:dusk_light": {
+      "enabled": true,
+      "color": 16766629,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:reinforced_dusk_light": {
+      "enabled": true,
+      "color": 16766629,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:dusk_emitter": {
+      "enabled": true,
+      "color": 16766629,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:dusk_lockbox": {
+      "enabled": true,
+      "color": 16762299,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:flare_spawner": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:eclipse_core": {
+      "enabled": true,
+      "color": 16449397,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:doomed_torch": {
+      "enabled": true,
+      "color": 16766396,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "eternal_starlight:wall_doomed_torch": {
+      "enabled": true,
+      "color": 16766396,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "eternal_starlight:doomed_redstone_torch": {
+      "enabled": true,
+      "color": 16724779,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "eternal_starlight:wall_doomed_redstone_torch": {
+      "enabled": true,
+      "color": 16724779,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "eternal_starlight:charged_chiseled_polished_doomeden_bricks": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:doomeden_light": {
+      "enabled": true,
+      "color": 16761513,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "eternal_starlight:starlight_portal": {
+      "enabled": true,
+      "color": 6056447,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "handcrafted:oven": {
+      "enabled": true,
+      "color": 16757866,
+      "radius": 10.0,
+      "intensity": 0.42
+    },
+    "minecraft:copper_torch": {
+      "enabled": true,
+      "color": 15663021,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "minecraft:copper_wall_torch": {
+      "enabled": true,
+      "color": 15663021,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "tf_dnv:shroom_lantern": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "tf_dnv:mushgloom_torch": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "tf_dnv:wall_mushgloom_torch": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "tf_dnv:steeleaf_lantern": {
+      "enabled": true,
+      "color": 8978271,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "apothic_enchanting:apothic_enchanting_table": {
+      "enabled": true,
+      "color": 9921535,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "apothic_enchanting:raven_enchanting_table": {
+      "enabled": true,
+      "color": 16748626,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "mcwlights:white_lamp": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:orange_lamp": {
+      "enabled": true,
+      "color": 16753226,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:magenta_lamp": {
+      "enabled": true,
+      "color": 15757536,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:light_blue_lamp": {
+      "enabled": true,
+      "color": 9226495,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:yellow_lamp": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:lime_lamp": {
+      "enabled": true,
+      "color": 11071584,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:pink_lamp": {
+      "enabled": true,
+      "color": 16752840,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:gray_lamp": {
+      "enabled": true,
+      "color": 13156532,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:light_gray_lamp": {
+      "enabled": true,
+      "color": 14735564,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:cyan_lamp": {
+      "enabled": true,
+      "color": 6349024,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:purple_lamp": {
+      "enabled": true,
+      "color": 11563248,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:blue_lamp": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:brown_lamp": {
+      "enabled": true,
+      "color": 14721120,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:green_lamp": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:red_lamp": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:black_lamp": {
+      "enabled": true,
+      "color": 10521720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:oak_tiki_torch": {
+      "enabled": true,
+      "color": 16760417,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:spruce_tiki_torch": {
+      "enabled": true,
+      "color": 16751670,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:birch_tiki_torch": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:jungle_tiki_torch": {
+      "enabled": true,
+      "color": 16760371,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:acacia_tiki_torch": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:dark_oak_tiki_torch": {
+      "enabled": true,
+      "color": 16759384,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:crimson_tiki_torch": {
+      "enabled": true,
+      "color": 16711945,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:warped_tiki_torch": {
+      "enabled": true,
+      "color": 3276796,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:mangrove_tiki_torch": {
+      "enabled": true,
+      "color": 16761701,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:bamboo_tiki_torch": {
+      "enabled": true,
+      "color": 10616611,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:soul_oak_tiki_torch": {
+      "enabled": true,
+      "color": 16760417,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "mcwlights:soul_spruce_tiki_torch": {
+      "enabled": true,
+      "color": 16751670,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "mcwlights:soul_birch_tiki_torch": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "mcwlights:soul_jungle_tiki_torch": {
+      "enabled": true,
+      "color": 16760371,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "mcwlights:soul_acacia_tiki_torch": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "mcwlights:soul_dark_oak_tiki_torch": {
+      "enabled": true,
+      "color": 16759384,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "mcwlights:soul_crimson_tiki_torch": {
+      "enabled": true,
+      "color": 16711945,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "mcwlights:soul_warped_tiki_torch": {
+      "enabled": true,
+      "color": 3276796,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "mcwlights:soul_mangrove_tiki_torch": {
+      "enabled": true,
+      "color": 16761701,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "mcwlights:soul_bamboo_tiki_torch": {
+      "enabled": true,
+      "color": 10616611,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "mcwlights:white_ceiling_light": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:orange_ceiling_light": {
+      "enabled": true,
+      "color": 16753226,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:magenta_ceiling_light": {
+      "enabled": true,
+      "color": 15757536,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:light_blue_ceiling_light": {
+      "enabled": true,
+      "color": 9226495,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:yellow_ceiling_light": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:lime_ceiling_light": {
+      "enabled": true,
+      "color": 11071584,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:pink_ceiling_light": {
+      "enabled": true,
+      "color": 16752840,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:gray_ceiling_light": {
+      "enabled": true,
+      "color": 13156532,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:light_gray_ceiling_light": {
+      "enabled": true,
+      "color": 14735564,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:cyan_ceiling_light": {
+      "enabled": true,
+      "color": 6349024,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:purple_ceiling_light": {
+      "enabled": true,
+      "color": 11563248,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:blue_ceiling_light": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:brown_ceiling_light": {
+      "enabled": true,
+      "color": 14721120,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:green_ceiling_light": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:red_ceiling_light": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:black_ceiling_light": {
+      "enabled": true,
+      "color": 10521720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:classic_street_lamp": {
+      "enabled": true,
+      "color": 16757336,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:double_street_lamp": {
+      "enabled": true,
+      "color": 16757336,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:soul_classic_street_lamp": {
+      "enabled": true,
+      "color": 16757336,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "mcwlights:soul_double_street_lamp": {
+      "enabled": true,
+      "color": 16757336,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "mcwlights:garden_light": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:white_paper_lamp": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:light_gray_paper_lamp": {
+      "enabled": true,
+      "color": 14735564,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:gray_paper_lamp": {
+      "enabled": true,
+      "color": 13156532,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:black_paper_lamp": {
+      "enabled": true,
+      "color": 10521720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:brown_paper_lamp": {
+      "enabled": true,
+      "color": 14721120,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:red_paper_lamp": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:orange_paper_lamp": {
+      "enabled": true,
+      "color": 16753226,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:yellow_paper_lamp": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:lime_paper_lamp": {
+      "enabled": true,
+      "color": 11071584,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:green_paper_lamp": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:cyan_paper_lamp": {
+      "enabled": true,
+      "color": 6349024,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:light_blue_paper_lamp": {
+      "enabled": true,
+      "color": 9226495,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:blue_paper_lamp": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:purple_paper_lamp": {
+      "enabled": true,
+      "color": 11563248,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:magenta_paper_lamp": {
+      "enabled": true,
+      "color": 15757536,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:pink_paper_lamp": {
+      "enabled": true,
+      "color": 16752840,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:striped_lantern": {
+      "enabled": true,
+      "color": 16758139,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:covered_lantern": {
+      "enabled": true,
+      "color": 16765596,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:chain_lantern": {
+      "enabled": true,
+      "color": 16758389,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:tavern_lantern": {
+      "enabled": true,
+      "color": 16762260,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:festive_lantern": {
+      "enabled": true,
+      "color": 16759698,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:cross_lantern": {
+      "enabled": true,
+      "color": 16757101,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:bell_lantern": {
+      "enabled": true,
+      "color": 16760190,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:wall_lantern": {
+      "enabled": true,
+      "color": 16755023,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:striped_wall_lantern": {
+      "enabled": true,
+      "color": 16758139,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:covered_wall_lantern": {
+      "enabled": true,
+      "color": 16765596,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:chain_wall_lantern": {
+      "enabled": true,
+      "color": 16758389,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:tavern_wall_lantern": {
+      "enabled": true,
+      "color": 16762260,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:festive_wall_lantern": {
+      "enabled": true,
+      "color": 16759698,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:cross_wall_lantern": {
+      "enabled": true,
+      "color": 16757101,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:bell_wall_lantern": {
+      "enabled": true,
+      "color": 16760190,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:wall_lamp": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:square_wall_lamp": {
+      "enabled": true,
+      "color": 16763502,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:framed_torch": {
+      "enabled": true,
+      "color": 16764757,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:iron_framed_torch": {
+      "enabled": true,
+      "color": 16764757,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:reinforced_torch": {
+      "enabled": true,
+      "color": 16764757,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:rustic_torch": {
+      "enabled": true,
+      "color": 16764757,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:upgraded_torch": {
+      "enabled": true,
+      "color": 16764757,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:redstone_lamp_slab": {
+      "enabled": true,
+      "color": 16759659,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:glowstone_slab": {
+      "enabled": true,
+      "color": 16767637,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:shroomlight_slab": {
+      "enabled": true,
+      "color": 16755033,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:sea_lantern_slab": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:cherry_tiki_torch": {
+      "enabled": true,
+      "color": 16748483,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:soul_cherry_tiki_torch": {
+      "enabled": true,
+      "color": 16748483,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "mcwlights:oak_ceiling_fan_light": {
+      "enabled": true,
+      "color": 16772291,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:spruce_ceiling_fan_light": {
+      "enabled": true,
+      "color": 16772295,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:birch_ceiling_fan_light": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:jungle_ceiling_fan_light": {
+      "enabled": true,
+      "color": 16770759,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:acacia_ceiling_fan_light": {
+      "enabled": true,
+      "color": 16765872,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:dark_oak_ceiling_fan_light": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:crimson_ceiling_fan_light": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:warped_ceiling_fan_light": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:mangrove_ceiling_fan_light": {
+      "enabled": true,
+      "color": 16768197,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:cherry_ceiling_fan_light": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:golden_low_candle_holder": {
+      "enabled": true,
+      "color": 16769339,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:golden_candle_holder": {
+      "enabled": true,
+      "color": 16769339,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:golden_wall_candle_holder": {
+      "enabled": true,
+      "color": 16769339,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:golden_double_candle_holder": {
+      "enabled": true,
+      "color": 16769339,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:golden_triple_candle_holder": {
+      "enabled": true,
+      "color": 16769339,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:golden_small_chandelier": {
+      "enabled": true,
+      "color": 16769339,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:golden_chandelier": {
+      "enabled": true,
+      "color": 16769339,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:copper_low_candle_holder": {
+      "enabled": true,
+      "color": 16745053,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:copper_candle_holder": {
+      "enabled": true,
+      "color": 16745053,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:copper_wall_candle_holder": {
+      "enabled": true,
+      "color": 16745053,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:copper_double_candle_holder": {
+      "enabled": true,
+      "color": 16745053,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:copper_triple_candle_holder": {
+      "enabled": true,
+      "color": 16745053,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:copper_small_chandelier": {
+      "enabled": true,
+      "color": 16745053,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:copper_chandelier": {
+      "enabled": true,
+      "color": 16745053,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:iron_low_candle_holder": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:iron_candle_holder": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:iron_wall_candle_holder": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:iron_double_candle_holder": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:iron_triple_candle_holder": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:iron_small_chandelier": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:iron_chandelier": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:thin_garden_light": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:tower_garden_light": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:covered_garden_light": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:round_garden_light": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwlights:striped_garden_light": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:lit_friendly_pumpkin": {
+      "enabled": true,
+      "color": 16749319,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:lit_screaming_pumpkin": {
+      "enabled": true,
+      "color": 16749319,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:lit_evil_pumpkin": {
+      "enabled": true,
+      "color": 16749319,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:lit_shocked_pumpkin": {
+      "enabled": true,
+      "color": 16749319,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:lit_smile_pumpkin": {
+      "enabled": true,
+      "color": 16749319,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:blue_decorated_christmas_tree_top": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:blue_decorated_christmas_tree_middle": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:blue_decorated_christmas_tree_bottom": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:blue_decorated_christmas_tree_base": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:red_decorated_christmas_tree_top": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:red_decorated_christmas_tree_middle": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:red_decorated_christmas_tree_bottom": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:red_decorated_christmas_tree_base": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:green_decorated_christmas_tree_top": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:green_decorated_christmas_tree_middle": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:green_decorated_christmas_tree_bottom": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:green_decorated_christmas_tree_base": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:yellow_decorated_christmas_tree_top": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:yellow_decorated_christmas_tree_middle": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:yellow_decorated_christmas_tree_bottom": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:yellow_decorated_christmas_tree_base": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:purple_decorated_christmas_tree_top": {
+      "enabled": true,
+      "color": 11563248,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:purple_decorated_christmas_tree_middle": {
+      "enabled": true,
+      "color": 11563248,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:purple_decorated_christmas_tree_bottom": {
+      "enabled": true,
+      "color": 11563248,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:purple_decorated_christmas_tree_base": {
+      "enabled": true,
+      "color": 11563248,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:colorful_decorated_christmas_tree_top": {
+      "enabled": true,
+      "color": 9174923,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:colorful_decorated_christmas_tree_middle": {
+      "enabled": true,
+      "color": 9174923,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:colorful_decorated_christmas_tree_bottom": {
+      "enabled": true,
+      "color": 9174923,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:colorful_decorated_christmas_tree_base": {
+      "enabled": true,
+      "color": 9174923,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:garland_colorful_lights": {
+      "enabled": true,
+      "color": 9699219,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:wavy_garland_colorful_lights": {
+      "enabled": true,
+      "color": 9699219,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:garland_blue_lights": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:wavy_garland_blue_lights": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:garland_green_lights": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:wavy_garland_green_lights": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:garland_red_lights": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:wavy_garland_red_lights": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:garland_orange_lights": {
+      "enabled": true,
+      "color": 16753226,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:wavy_garland_orange_lights": {
+      "enabled": true,
+      "color": 16753226,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:garland_yellow_lights": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:wavy_garland_yellow_lights": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:garland_purple_lights": {
+      "enabled": true,
+      "color": 11563248,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:wavy_garland_purple_lights": {
+      "enabled": true,
+      "color": 11563248,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:white_garland_colorful_lights": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:white_wavy_garland_colorful_lights": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:white_garland_blue_lights": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:white_wavy_garland_blue_lights": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:white_garland_green_lights": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:white_wavy_garland_green_lights": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:white_garland_red_lights": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:white_wavy_garland_red_lights": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:white_garland_orange_lights": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:white_wavy_garland_orange_lights": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:white_garland_yellow_lights": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:white_wavy_garland_yellow_lights": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:white_garland_purple_lights": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:white_wavy_garland_purple_lights": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:colorful_string_lights": {
+      "enabled": true,
+      "color": 16761444,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:green_string_lights": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:red_string_lights": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:blue_string_lights": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:purple_string_lights": {
+      "enabled": true,
+      "color": 11563248,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:orange_string_lights": {
+      "enabled": true,
+      "color": 16753226,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:yellow_string_lights": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:colorful_cube_string_lights": {
+      "enabled": true,
+      "color": 16761444,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:green_cube_string_lights": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:red_cube_string_lights": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:blue_cube_string_lights": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:purple_cube_string_lights": {
+      "enabled": true,
+      "color": 11563248,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:orange_cube_string_lights": {
+      "enabled": true,
+      "color": 16753226,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:yellow_cube_string_lights": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:colorful_tiny_string_lights": {
+      "enabled": true,
+      "color": 16761444,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:green_tiny_string_lights": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:red_tiny_string_lights": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:blue_tiny_string_lights": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:purple_tiny_string_lights": {
+      "enabled": true,
+      "color": 11563248,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:orange_tiny_string_lights": {
+      "enabled": true,
+      "color": 16753226,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "mcwholidays:yellow_tiny_string_lights": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "travelersbackpack:gold": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "travelersbackpack:nether": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "magic_vibe_decorations:ender_amethyst_crystal": {
+      "enabled": true,
+      "color": 9379327,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "magic_vibe_decorations:nether_crystal": {
+      "enabled": true,
+      "color": 16758016,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "magic_vibe_decorations:overworld_secrets_crystal": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "magic_vibe_decorations:crystallised_ender_amethyst": {
+      "enabled": true,
+      "color": 11862527,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "magic_vibe_decorations:crystallised_nether_crystal": {
+      "enabled": true,
+      "color": 16757771,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "magic_vibe_decorations:crystallised_overworld_crystal": {
+      "enabled": true,
+      "color": 16773702,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "magic_vibe_decorations:nature_rune": {
+      "enabled": true,
+      "color": 1048320,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "magic_vibe_decorations:air_rune": {
+      "enabled": true,
+      "color": 14338303,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "magic_vibe_decorations:fire_rune": {
+      "enabled": true,
+      "color": 16745728,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "magic_vibe_decorations:water_rune": {
+      "enabled": true,
+      "color": 39423,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "magic_vibe_decorations:galaxy_rune": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "magic_vibe_decorations:yellow_pumpkin_lamp": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "magic_vibe_decorations:blue_pumpkin_lamp": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "magic_vibe_decorations:red_pumpkin_lamp": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "magic_vibe_decorations:green_pumpkin_lamp": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "magic_vibe_decorations:pink_pumpkin_lamp": {
+      "enabled": true,
+      "color": 16752840,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "magic_vibe_decorations:ametrine_crystal_lamp": {
+      "enabled": true,
+      "color": 16549887,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "magic_vibe_decorations:aquamarine_crystal_lamp": {
+      "enabled": true,
+      "color": 60415,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "magic_vibe_decorations:citrine_crystal_lamp": {
+      "enabled": true,
+      "color": 16772977,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "magic_vibe_decorations:rubellite_crystal_lamp": {
+      "enabled": true,
+      "color": 16711842,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "magic_vibe_decorations:ender_amethyst_crystal_lamp": {
+      "enabled": true,
+      "color": 11862527,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "magic_vibe_decorations:obsidian_crystal_lamp": {
+      "enabled": true,
+      "color": 5000191,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "magic_vibe_decorations:lapis_crystal_lamp": {
+      "enabled": true,
+      "color": 1447679,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "magic_vibe_decorations:nether_crystal_lamp": {
+      "enabled": true,
+      "color": 16757771,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "magic_vibe_decorations:emerald_crystal_lamp": {
+      "enabled": true,
+      "color": 65355,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "magic_vibe_decorations:diamond_crystal_lamp": {
+      "enabled": true,
+      "color": 63743,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "magic_vibe_decorations:overworld_crystal_lamp": {
+      "enabled": true,
+      "color": 16768515,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "magic_vibe_decorations:quartz_crystal_lamp": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "magic_vibe_decorations:cluster_1": {
+      "enabled": true,
+      "color": 16164351,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "magic_vibe_decorations:cluster_2": {
+      "enabled": true,
+      "color": 63743,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "magic_vibe_decorations:cluster_3": {
+      "enabled": true,
+      "color": 328959,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "magic_vibe_decorations:cluster_4": {
+      "enabled": true,
+      "color": 60415,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "magic_vibe_decorations:cluster_5": {
+      "enabled": true,
+      "color": 16766068,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "magic_vibe_decorations:cluster_6": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "magic_vibe_decorations:cluster_7": {
+      "enabled": true,
+      "color": 10182399,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "magic_vibe_decorations:cluster_8": {
+      "enabled": true,
+      "color": 16712801,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "magic_vibe_decorations:cluster_9": {
+      "enabled": true,
+      "color": 65355,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "magic_vibe_decorations:crystal_ball": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "magic_vibe_decorations:hibernating_crystal_ball": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "magic_vibe_decorations:ender_amethyst_star_ball": {
+      "enabled": true,
+      "color": 11862527,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "magic_vibe_decorations:nether_crystal_star_ball": {
+      "enabled": true,
+      "color": 16757771,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "magic_vibe_decorations:overworld_crystal_star_ball": {
+      "enabled": true,
+      "color": 16187199,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "magic_vibe_decorations:ametrine_star_ball": {
+      "enabled": true,
+      "color": 16164351,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "magic_vibe_decorations:rubellite_star_ball": {
+      "enabled": true,
+      "color": 16711842,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "magic_vibe_decorations:aquamarine_star_ball": {
+      "enabled": true,
+      "color": 60415,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "magic_vibe_decorations:diamond_crystal_star_ball": {
+      "enabled": true,
+      "color": 63743,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "magic_vibe_decorations:lapis_crystal_star_ball": {
+      "enabled": true,
+      "color": 1447679,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "magic_vibe_decorations:emerald_crystal_star_ball": {
+      "enabled": true,
+      "color": 65378,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "magic_vibe_decorations:citrine_star_ball": {
+      "enabled": true,
+      "color": 16772977,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "magic_vibe_decorations:quartz_crystal_star_ball": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "magic_vibe_decorations:obsidian_crystal_star_ball": {
+      "enabled": true,
+      "color": 5000191,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "magic_vibe_decorations:ender_amethyst_fairy_lights": {
+      "enabled": true,
+      "color": 9193983,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "magic_vibe_decorations:nether_fairy_lights": {
+      "enabled": true,
+      "color": 9193983,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "magic_vibe_decorations:ametrine_fairy_lights": {
+      "enabled": true,
+      "color": 9193983,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "magic_vibe_decorations:blue_crystal_fairy_lights": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "magic_vibe_decorations:citrine_fairy_lights": {
+      "enabled": true,
+      "color": 9193983,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "magic_vibe_decorations:emerald_fairy_lights": {
+      "enabled": true,
+      "color": 9193983,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "magic_vibe_decorations:rubellite_fairy_lights": {
+      "enabled": true,
+      "color": 9193983,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "magic_vibe_decorations:fairy_lights": {
+      "enabled": true,
+      "color": 8257370,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "magic_vibe_decorations:witchy_brewing_pot": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "magic_vibe_decorations:witchy_brewing_pot_active": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "lootr:trophy": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "hybrid_aquatic:glowing_plankton": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "hybrid_aquatic:glowstick": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "hybrid_aquatic:wall_glowstick": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "hybrid_aquatic:buoy": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "hybrid_aquatic:glowslime_block": {
+      "enabled": true,
+      "color": 9437147,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "ars_nouveau:mage_block": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "ars_nouveau:light_block": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "ars_nouveau:temporary_light_block": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "ars_nouveau:relay": {
+      "enabled": true,
+      "color": 14592511,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "ars_nouveau:relay_splitter": {
+      "enabled": true,
+      "color": 14592511,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "ars_nouveau:arcane_core": {
+      "enabled": true,
+      "color": 16768685,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "ars_nouveau:volcanic_sourcelink": {
+      "enabled": true,
+      "color": 16769688,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "ars_nouveau:source_gem_block": {
+      "enabled": true,
+      "color": 13793535,
+      "radius": 5.0,
+      "intensity": 0.3
+    },
+    "ars_nouveau:sconce": {
+      "enabled": true,
+      "color": 16775560,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "ars_nouveau:sourcestone_sconce": {
+      "enabled": true,
+      "color": 12750591,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "ars_nouveau:polished_sconce": {
+      "enabled": true,
+      "color": 16751341,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "ars_nouveau:archwood_sconce": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "ars_nouveau:source_lamp": {
+      "enabled": true,
+      "color": 14257663,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "ars_nouveau:magic_fire": {
+      "enabled": true,
+      "color": 16765345,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "ars_nouveau:drygmy_stone": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "ars_nouveau:relay_deposit": {
+      "enabled": true,
+      "color": 14592511,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "ars_nouveau:relay_warp": {
+      "enabled": true,
+      "color": 14592511,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "ars_nouveau:relay_collector": {
+      "enabled": true,
+      "color": 14592511,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "ars_nouveau:mendosteen_pod": {
+      "enabled": true,
+      "color": 7274413,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "ars_nouveau:bastion_pod": {
+      "enabled": true,
+      "color": 16085247,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "ars_nouveau:frostaya_pod": {
+      "enabled": true,
+      "color": 7455743,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "ars_nouveau:bombegranate_pod": {
+      "enabled": true,
+      "color": 16740215,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "ars_nouveau:mob_jar": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "ars_nouveau:falseweave": {
+      "enabled": true,
+      "color": 12138239,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "ars_nouveau:mirrorweave": {
+      "enabled": true,
+      "color": 11612159,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "ars_nouveau:ghostweave": {
+      "enabled": true,
+      "color": 12138239,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "ars_nouveau:magelight_torch": {
+      "enabled": true,
+      "color": 16775562,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "ars_nouveau:brazier_relay": {
+      "enabled": true,
+      "color": 13408511,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "ars_nouveau:ritual_brazier": {
+      "enabled": true,
+      "color": 16767636,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "ars_nouveau:sky_block": {
+      "enabled": true,
+      "color": 12730879,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "ars_nouveau:temporary_block": {
+      "enabled": true,
+      "color": 11612159,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "wildscapes:luminous_mushroom": {
+      "enabled": true,
+      "color": 16770367,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "wildscapes:shelf_luminous_mushroom": {
+      "enabled": true,
+      "color": 16770363,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "wildscapes:bonfire": {
+      "enabled": true,
+      "color": 16768874,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "wildscapes:soul_bonfire": {
+      "enabled": true,
+      "color": 9829631,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "wildscapes:cauldron_of_souls": {
+      "enabled": true,
+      "color": 13297919,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "wildscapes:summoning_bonfire": {
+      "enabled": true,
+      "color": 12682495,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "wildscapes:incendiary_fire": {
+      "enabled": true,
+      "color": 13334015,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "aether:aether_portal": {
+      "enabled": true,
+      "color": 1332735,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "aether:quicksoil_glass": {
+      "enabled": true,
+      "color": 16771171,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "aether:quicksoil_glass_pane": {
+      "enabled": true,
+      "color": 16771171,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "aether:ambrosium_wall_torch": {
+      "enabled": true,
+      "color": 16775784,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "aether:ambrosium_torch": {
+      "enabled": true,
+      "color": 16775784,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "aether:sentry_stone": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "aether:light_angelic_stone": {
+      "enabled": true,
+      "color": 16768925,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "aether:light_hellfire_stone": {
+      "enabled": true,
+      "color": 16737099,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "aether:locked_sentry_stone": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "aether:locked_light_angelic_stone": {
+      "enabled": true,
+      "color": 16768925,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "aether:locked_light_hellfire_stone": {
+      "enabled": true,
+      "color": 16737099,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "aether:trapped_sentry_stone": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "aether:trapped_light_angelic_stone": {
+      "enabled": true,
+      "color": 16768925,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "aether:trapped_light_hellfire_stone": {
+      "enabled": true,
+      "color": 16737099,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "aether:treasure_doorway_sentry_stone": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "aether:treasure_doorway_light_angelic_stone": {
+      "enabled": true,
+      "color": 16768925,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "aether:treasure_doorway_light_hellfire_stone": {
+      "enabled": true,
+      "color": 16737099,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "deep_aether:radiant_orchid": {
+      "enabled": true,
+      "color": 13736191,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "deep_aether:glowing_spores": {
+      "enabled": true,
+      "color": 16761756,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "deep_aether:glowing_vine": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "deep_aether:light_nimbus_stone": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "deep_aether:locked_light_nimbus_stone": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "deep_aether:trapped_light_nimbus_stone": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "deep_aether:boss_doorway_light_nimbus_stone": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "deep_aether:treasure_doorway_light_nimbus_stone": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "deep_aether:light_nimbus_pillar": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "deep_aether:locked_light_nimbus_pillar": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "deep_aether:trapped_light_nimbus_pillar": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "deep_aether:boss_doorway_nimbus_pillar": {
+      "enabled": true,
+      "color": 10938367,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "deep_aether:boss_doorway_light_nimbus_pillar": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "deep_aether:treasure_doorway_light_nimbus_pillar": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "deep_aether:aerglow_blossom_block": {
+      "enabled": true,
+      "color": 13740031,
+      "radius": 7.0,
+      "intensity": 0.35
+    },
+    "deep_aether:skyjade_lantern": {
+      "enabled": true,
+      "color": 15662967,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "deep_aether:ambrosium_tiki_torch": {
+      "enabled": true,
+      "color": 16515005,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "galosphere:burrow_anchor": {
+      "enabled": true,
+      "color": 1562111,
+      "radius": 5.0,
+      "intensity": 0.3
+    },
+    "galosphere:chandelier": {
+      "enabled": true,
+      "color": 16745786,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "galosphere:soul_chandelier": {
+      "enabled": true,
+      "color": 3859967,
+      "radius": 7.0,
+      "intensity": 0.35
+    },
+    "galosphere:light_stand": {
+      "enabled": true,
+      "color": 11585023,
+      "radius": 10.0,
+      "intensity": 0.42
+    },
+    "galosphere:soul_light_stand": {
+      "enabled": true,
+      "color": 11585023,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "galosphere:glow_berries_palladium_lattice": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "galosphere:shadow_frame": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "galosphere:allurite_cluster": {
+      "enabled": true,
+      "color": 7274483,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "galosphere:lumiere_cluster": {
+      "enabled": true,
+      "color": 16765287,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "galosphere:glinted_allurite_cluster": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "galosphere:glinted_lumiere_cluster": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "galosphere:glinted_amethyst_cluster": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "galosphere:amethyst_lamp": {
+      "enabled": true,
+      "color": 14989311,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "galosphere:allurite_lamp": {
+      "enabled": true,
+      "color": 10092541,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "galosphere:lumiere_lamp": {
+      "enabled": true,
+      "color": 16768385,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "galosphere:lichen_moss": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "galosphere:lichen_cordyceps": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "galosphere:glow_ink_clumps": {
+      "enabled": true,
+      "color": 5439447,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "galosphere:pink_salt_lamp": {
+      "enabled": true,
+      "color": 16752840,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "galosphere:pink_salt_cluster": {
+      "enabled": true,
+      "color": 16752840,
+      "radius": 5.0,
+      "intensity": 0.3
+    },
+    "naturalist:glow_goop": {
+      "enabled": true,
+      "color": 16750848,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "twilightforest:twilight_portal": {
+      "enabled": true,
+      "color": 8586495,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "twilightforest:firefly_jar": {
+      "enabled": true,
+      "color": 14217338,
+      "radius": 7.0,
+      "intensity": 0.35
+    },
+    "twilightforest:firefly_particle_spawner": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "twilightforest:torchberry_plant": {
+      "enabled": true,
+      "color": 16773287,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "twilightforest:fire_jet": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "twilightforest:encased_fire_jet": {
+      "enabled": true,
+      "color": 16768904,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "twilightforest:firefly": {
+      "enabled": true,
+      "color": 14217338,
+      "radius": 5.0,
+      "intensity": 0.3
+    },
+    "twilightforest:moonworm": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "twilightforest:brazier": {
+      "enabled": true,
+      "color": 16758128,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "twilightforest:skull_chest": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "twilightforest:keepsake_casket": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "twilightforest:ominous_fire": {
+      "enabled": true,
+      "color": 8935423,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "twilightforest:ominous_candle": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "twilightforest:ominous_white_candle": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "twilightforest:ominous_orange_candle": {
+      "enabled": true,
+      "color": 16753226,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "twilightforest:ominous_magenta_candle": {
+      "enabled": true,
+      "color": 15757536,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "twilightforest:ominous_light_blue_candle": {
+      "enabled": true,
+      "color": 9226495,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "twilightforest:ominous_yellow_candle": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "twilightforest:ominous_lime_candle": {
+      "enabled": true,
+      "color": 11071584,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "twilightforest:ominous_pink_candle": {
+      "enabled": true,
+      "color": 16752840,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "twilightforest:ominous_gray_candle": {
+      "enabled": true,
+      "color": 13156532,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "twilightforest:ominous_light_gray_candle": {
+      "enabled": true,
+      "color": 14735564,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "twilightforest:ominous_cyan_candle": {
+      "enabled": true,
+      "color": 6349024,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "twilightforest:ominous_purple_candle": {
+      "enabled": true,
+      "color": 11563248,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "twilightforest:ominous_blue_candle": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "twilightforest:ominous_brown_candle": {
+      "enabled": true,
+      "color": 14721120,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "twilightforest:ominous_green_candle": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "twilightforest:ominous_red_candle": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "twilightforest:ominous_black_candle": {
+      "enabled": true,
+      "color": 10521720,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "twilightforest:antibuilder": {
+      "enabled": true,
+      "color": 16756274,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "twilightforest:ghast_trap": {
+      "enabled": true,
+      "color": 16768904,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "twilightforest:carminite_reactor": {
+      "enabled": true,
+      "color": 16756071,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "twilightforest:trollber": {
+      "enabled": true,
+      "color": 16771518,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "twilightforest:cinder_furnace": {
+      "enabled": true,
+      "color": 16768394,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "twilightforest:time_log_core": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "twilightforest:transformation_log_core": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "twilightforest:mining_log_core": {
+      "enabled": true,
+      "color": 16767136,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "twilightforest:sorting_log_core": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "thaumon:arcane_lantern": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "thaumon:eldritch_lantern": {
+      "enabled": true,
+      "color": 12096255,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "thaumon:ancient_lantern": {
+      "enabled": true,
+      "color": 16768183,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "thaumon:crystal_lamp": {
+      "enabled": true,
+      "color": 12485887,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "farmersdelight:stove": {
+      "enabled": true,
+      "color": 16748877,
+      "radius": 10.0,
+      "intensity": 0.42
+    },
+    "farmersdelight:gleaming_salad_block": {
+      "enabled": true,
+      "color": 16746291,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "suppsquared:gold_candle_holder": {
+      "enabled": true,
+      "color": 16771138,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "suppsquared:gold_candle_holder_white": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "suppsquared:gold_candle_holder_light_gray": {
+      "enabled": true,
+      "color": 14735564,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "suppsquared:gold_candle_holder_gray": {
+      "enabled": true,
+      "color": 13156532,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "suppsquared:gold_candle_holder_black": {
+      "enabled": true,
+      "color": 10521720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "suppsquared:gold_candle_holder_brown": {
+      "enabled": true,
+      "color": 14721120,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "suppsquared:gold_candle_holder_red": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "suppsquared:gold_candle_holder_orange": {
+      "enabled": true,
+      "color": 16753226,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "suppsquared:gold_candle_holder_yellow": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "suppsquared:gold_candle_holder_lime": {
+      "enabled": true,
+      "color": 11071584,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "suppsquared:gold_candle_holder_green": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "suppsquared:gold_candle_holder_cyan": {
+      "enabled": true,
+      "color": 6349024,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "suppsquared:gold_candle_holder_light_blue": {
+      "enabled": true,
+      "color": 9226495,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "suppsquared:gold_candle_holder_blue": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "suppsquared:gold_candle_holder_purple": {
+      "enabled": true,
+      "color": 11563248,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "suppsquared:gold_candle_holder_magenta": {
+      "enabled": true,
+      "color": 15757536,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "suppsquared:gold_candle_holder_pink": {
+      "enabled": true,
+      "color": 16752840,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "suppsquared:metal_frame": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "suppsquared:metal_brace": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "suppsquared:metal_cross_brace": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "suppsquared:copper_lantern": {
+      "enabled": true,
+      "color": 16750676,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "suppsquared:brass_lantern": {
+      "enabled": true,
+      "color": 16760392,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "suppsquared:crimson_lantern": {
+      "enabled": true,
+      "color": 16754976,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "deeperdarker:sculk_gleam": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "deeperdarker:porous_sculk_gleam": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "deeperdarker:gloomslate_light": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "deeperdarker:lite_block": {
+      "enabled": true,
+      "color": 12713977,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "deeperdarker:bordered_lite_block": {
+      "enabled": true,
+      "color": 11206650,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "deeperdarker:gloomy_geyser": {
+      "enabled": true,
+      "color": 16732691,
+      "radius": 7.0,
+      "intensity": 0.35
+    },
+    "deeperdarker:sculk_stone_redstone_ore": {
+      "enabled": true,
+      "color": 16737648,
+      "radius": 7.0,
+      "intensity": 0.35
+    },
+    "deeperdarker:gloomslate_redstone_ore": {
+      "enabled": true,
+      "color": 16723498,
+      "radius": 7.0,
+      "intensity": 0.35
+    },
+    "deeperdarker:glowing_flowers": {
+      "enabled": true,
+      "color": 15269760,
+      "radius": 7.0,
+      "intensity": 0.35
+    },
+    "deeperdarker:glowing_grass": {
+      "enabled": true,
+      "color": 16752896,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "deeperdarker:gloomy_cactus": {
+      "enabled": true,
+      "color": 16752384,
+      "radius": 5.0,
+      "intensity": 0.3
+    },
+    "deeperdarker:glowing_vines_plant": {
+      "enabled": true,
+      "color": 9109486,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "deeperdarker:ice_lily": {
+      "enabled": true,
+      "color": 5829887,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "deeperdarker:lily_flower": {
+      "enabled": true,
+      "color": 9961434,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "deeperdarker:otherside_portal": {
+      "enabled": true,
+      "color": 46079,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "herbalbrews:stove": {
+      "enabled": true,
+      "color": 16740942,
+      "radius": 10.0,
+      "intensity": 0.42
+    },
+    "herbalbrews:cauldron": {
+      "enabled": true,
+      "color": 12048895,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "hexalia:ritual_table": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "hexalia:small_cauldron": {
+      "enabled": true,
+      "color": 16755241,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "hexalia:censer": {
+      "enabled": true,
+      "color": 16755241,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "hexalia:candle_skull": {
+      "enabled": true,
+      "color": 16765075,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "hexalia:wither_candle_skull": {
+      "enabled": true,
+      "color": 16765075,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "hexalia:celestial_bloom": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "hexalia:lotus_flower": {
+      "enabled": true,
+      "color": 16761821,
+      "radius": 5.0,
+      "intensity": 0.3
+    },
+    "hexalia:galeberries_vine": {
+      "enabled": true,
+      "color": 5898064,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "hexalia:galeberries_vine_plant": {
+      "enabled": true,
+      "color": 5898064,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "hexalia:salt_lamp": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "hexalia:celestial_crystal_block": {
+      "enabled": true,
+      "color": 2287615,
+      "radius": 5.0,
+      "intensity": 0.3
+    },
+    "hexalia:rustic_oven": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "camping:grill": {
+      "enabled": true,
+      "color": 16738665,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "winterly:raw_cryomarble_shard": {
+      "enabled": true,
+      "color": 10414335,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "amendments:liquid_cauldron": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:hanging_flower_pot": {
+      "enabled": true,
+      "color": 16743512,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:carpet_stairs": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:carpet_slab": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:skull_candle": {
+      "enabled": true,
+      "color": 16760213,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "amendments:skull_candle_wall": {
+      "enabled": true,
+      "color": 16760213,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "amendments:skull_candle_soul": {
+      "enabled": true,
+      "color": 16760213,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "amendments:skull_candle_soul_wall": {
+      "enabled": true,
+      "color": 16760213,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "waystones:warp_portal": {
+      "enabled": true,
+      "color": 5778431,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "waystones:fleeting_memorial": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 5.0,
+      "intensity": 0.3
+    },
+    "environmental:dwarf_spruce_torch": {
+      "enabled": true,
+      "color": 16771421,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "environmental:dwarf_spruce_plant_torch": {
+      "enabled": true,
+      "color": 16774508,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "environmental:dwarf_spruce_soul_torch": {
+      "enabled": true,
+      "color": 8323040,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "environmental:dwarf_spruce_plant_soul_torch": {
+      "enabled": true,
+      "color": 9699277,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "environmental:dwarf_spruce_redstone_torch": {
+      "enabled": true,
+      "color": 16771456,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "environmental:dwarf_spruce_plant_redstone_torch": {
+      "enabled": true,
+      "color": 16729105,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "environmental:dwarf_spruce_ender_torch": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "environmental:dwarf_spruce_plant_ender_torch": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "environmental:dwarf_spruce_cupric_torch": {
+      "enabled": true,
+      "color": 11337602,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "environmental:dwarf_spruce_plant_cupric_torch": {
+      "enabled": true,
+      "color": 12124036,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "clayworks:kiln": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 10.0,
+      "intensity": 0.42
+    },
+    "upgrade_aquatic:luminous_prismarine": {
+      "enabled": true,
+      "color": 7339986,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "upgrade_aquatic:luminous_prismarine_stairs": {
+      "enabled": true,
+      "color": 7339986,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "upgrade_aquatic:luminous_prismarine_slab": {
+      "enabled": true,
+      "color": 7339986,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "upgrade_aquatic:tooth_lantern": {
+      "enabled": true,
+      "color": 13101311,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "upgrade_aquatic:elder_prismarine_coral_block": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 5.0,
+      "intensity": 0.3
+    },
+    "upgrade_aquatic:prismarine_coral_block": {
+      "enabled": true,
+      "color": 6946790,
+      "radius": 5.0,
+      "intensity": 0.3
+    },
+    "upgrade_aquatic:pink_jelly_torch": {
+      "enabled": true,
+      "color": 16752840,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "upgrade_aquatic:purple_jelly_torch": {
+      "enabled": true,
+      "color": 11563248,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "upgrade_aquatic:blue_jelly_torch": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "upgrade_aquatic:green_jelly_torch": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "upgrade_aquatic:yellow_jelly_torch": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "upgrade_aquatic:orange_jelly_torch": {
+      "enabled": true,
+      "color": 16753226,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "upgrade_aquatic:red_jelly_torch": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "upgrade_aquatic:white_jelly_torch": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "upgrade_aquatic:pink_jelly_wall_torch": {
+      "enabled": true,
+      "color": 16752840,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "upgrade_aquatic:purple_jelly_wall_torch": {
+      "enabled": true,
+      "color": 11563248,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "upgrade_aquatic:blue_jelly_wall_torch": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "upgrade_aquatic:green_jelly_wall_torch": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "upgrade_aquatic:yellow_jelly_wall_torch": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "upgrade_aquatic:orange_jelly_wall_torch": {
+      "enabled": true,
+      "color": 16753226,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "upgrade_aquatic:red_jelly_wall_torch": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "upgrade_aquatic:white_jelly_wall_torch": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "autumnity:soul_jack_o_lantern": {
+      "enabled": true,
+      "color": 16769420,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "autumnity:redstone_jack_o_lantern": {
+      "enabled": true,
+      "color": 16733952,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "autumnity:ender_jack_o_lantern": {
+      "enabled": true,
+      "color": 16762869,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "autumnity:cupric_jack_o_lantern": {
+      "enabled": true,
+      "color": 16773715,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "autumnity:large_jack_o_lantern_slice": {
+      "enabled": true,
+      "color": 16759614,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "autumnity:large_soul_jack_o_lantern_slice": {
+      "enabled": true,
+      "color": 16762723,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "autumnity:large_redstone_jack_o_lantern_slice": {
+      "enabled": true,
+      "color": 16751641,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "autumnity:large_ender_jack_o_lantern_slice": {
+      "enabled": true,
+      "color": 16759475,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "autumnity:large_cupric_jack_o_lantern_slice": {
+      "enabled": true,
+      "color": 16766529,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "azurelib:lightblock": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "simplyswords:runic_forge": {
+      "enabled": true,
+      "color": 16768905,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "thaumaturge:smelter_basic": {
+      "enabled": true,
+      "color": 16766300,
+      "radius": 10.0,
+      "intensity": 0.42
+    },
+    "thaumaturge:smelter_thaumium": {
+      "enabled": true,
+      "color": 16766818,
+      "radius": 10.0,
+      "intensity": 0.42
+    },
+    "thaumaturge:smelter_void": {
+      "enabled": true,
+      "color": 16766300,
+      "radius": 10.0,
+      "intensity": 0.42
+    },
+    "thaumaturge:flux_gas": {
+      "enabled": true,
+      "color": 12596991,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "thaumaturge:taint_feature": {
+      "enabled": true,
+      "color": 13064703,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "thaumaturge:taint_fibre": {
+      "enabled": true,
+      "color": 12532223,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "thaumaturge:taint_spore_stalk": {
+      "enabled": true,
+      "color": 14631167,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "thaumaturge:nitor_white": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "thaumaturge:nitor_orange": {
+      "enabled": true,
+      "color": 16753226,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "thaumaturge:nitor_magenta": {
+      "enabled": true,
+      "color": 15757536,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "thaumaturge:nitor_light_blue": {
+      "enabled": true,
+      "color": 9226495,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "thaumaturge:nitor_yellow": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "thaumaturge:nitor_lime": {
+      "enabled": true,
+      "color": 11071584,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "thaumaturge:nitor_pink": {
+      "enabled": true,
+      "color": 16752840,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "thaumaturge:nitor_gray": {
+      "enabled": true,
+      "color": 13156532,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "thaumaturge:nitor_light_gray": {
+      "enabled": true,
+      "color": 14735564,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "thaumaturge:nitor_cyan": {
+      "enabled": true,
+      "color": 6349024,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "thaumaturge:nitor_purple": {
+      "enabled": true,
+      "color": 11563248,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "thaumaturge:nitor_blue": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "thaumaturge:nitor_brown": {
+      "enabled": true,
+      "color": 14721120,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "thaumaturge:nitor_green": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "thaumaturge:nitor_red": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "thaumaturge:nitor_black": {
+      "enabled": true,
+      "color": 10521720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "thaumaturge:candle_white": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "thaumaturge:candle_orange": {
+      "enabled": true,
+      "color": 16753226,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "thaumaturge:candle_magenta": {
+      "enabled": true,
+      "color": 15757536,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "thaumaturge:candle_light_blue": {
+      "enabled": true,
+      "color": 9226495,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "thaumaturge:candle_yellow": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "thaumaturge:candle_lime": {
+      "enabled": true,
+      "color": 11071584,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "thaumaturge:candle_pink": {
+      "enabled": true,
+      "color": 16752840,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "thaumaturge:candle_gray": {
+      "enabled": true,
+      "color": 13156532,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "thaumaturge:candle_light_gray": {
+      "enabled": true,
+      "color": 14735564,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "thaumaturge:candle_cyan": {
+      "enabled": true,
+      "color": 6349024,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "thaumaturge:candle_purple": {
+      "enabled": true,
+      "color": 11563248,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "thaumaturge:candle_blue": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "thaumaturge:candle_brown": {
+      "enabled": true,
+      "color": 14721120,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "thaumaturge:candle_green": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "thaumaturge:candle_red": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "thaumaturge:candle_black": {
+      "enabled": true,
+      "color": 10521720,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "thaumaturge:candle_holder_brass": {
+      "enabled": true,
+      "color": 16756506,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "thaumaturge:candle_holder_thaumium": {
+      "enabled": true,
+      "color": 11046143,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "thaumaturge:candle_holder_void": {
+      "enabled": true,
+      "color": 9515519,
+      "radius": 11.0,
+      "intensity": 0.43
+    },
+    "thaumaturge:stone_eldritch_tile": {
+      "enabled": true,
+      "color": 16769706,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "thaumaturge:vis_battery": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "thaumaturge:lamp_arcane": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "thaumaturge:lamp_growth": {
+      "enabled": true,
+      "color": 16767070,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "thaumaturge:lamp_fertility": {
+      "enabled": true,
+      "color": 16767070,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "thaumaturge:shimmerleaf": {
+      "enabled": true,
+      "color": 13041651,
+      "radius": 5.0,
+      "intensity": 0.3
+    },
+    "thaumaturge:ethereal_bloom": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "thaumaturge:cinderpearl": {
+      "enabled": true,
+      "color": 16759362,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "thaumaturge:vishroom": {
+      "enabled": true,
+      "color": 16722345,
+      "radius": 5.0,
+      "intensity": 0.3
+    },
+    "thaumaturge:potted_ethereal_bloom": {
+      "enabled": true,
+      "color": 16743512,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "thaumaturge:potted_shimmerleaf": {
+      "enabled": true,
+      "color": 16743512,
+      "radius": 5.0,
+      "intensity": 0.3
+    },
+    "thaumaturge:potted_cinderpearl": {
+      "enabled": true,
+      "color": 16743512,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "thaumaturge:potted_vishroom": {
+      "enabled": true,
+      "color": 16743512,
+      "radius": 5.0,
+      "intensity": 0.3
+    },
+    "thaumaturge:advanced_alchemical_furnace": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "thaumaturge:mana_pod": {
+      "enabled": true,
+      "color": 11665259,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "thaumaturge:effect_shock": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "thaumaturge:eldritch_crust_glowing": {
+      "enabled": true,
+      "color": 16769706,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "thaumaturge:eldritch_door": {
+      "enabled": true,
+      "color": 16769190,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "thaumaturge:eldritch_stone_crystal": {
+      "enabled": true,
+      "color": 16770218,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "thaumaturge:eldritch_altar": {
+      "enabled": true,
+      "color": 16769706,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "thaumaturge:eldritch_obelisk": {
+      "enabled": true,
+      "color": 16769706,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "thaumaturge:eldritch_pillar": {
+      "enabled": true,
+      "color": 16769706,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "thaumaturge:eldritch_capstone": {
+      "enabled": true,
+      "color": 16769706,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "thaumaturge:eldritch_portal": {
+      "enabled": true,
+      "color": 16769450,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "thaumaturge:infernal_furnace": {
+      "enabled": true,
+      "color": 16769935,
+      "radius": 10.0,
+      "intensity": 0.42
+    },
+    "thaumaturge:hole": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "thaumaturge:effect_sap": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "thaumaturge:effect_glimmer": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "enderscape:end_trial_spawner": {
+      "enabled": true,
+      "color": 10396927,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "enderscape:end_vault": {
+      "enabled": true,
+      "color": 13530111,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "enderscape:alluring_magnia_sprout": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "enderscape:repulsive_magnia_sprout": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "enderscape:end_lamp": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "enderscape:wisp_flower": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "enderscape:bulb_flower": {
+      "enabled": true,
+      "color": 16772252,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "enderscape:bulb_lantern": {
+      "enabled": true,
+      "color": 14286757,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "enderscape:blinklight_vines_body": {
+      "enabled": true,
+      "color": 11914751,
+      "radius": 5.0,
+      "intensity": 0.3
+    },
+    "enderscape:blinklight_vines_head": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "enderscape:blinklamp": {
+      "enabled": true,
+      "color": 8882943,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "enderscape:potted_blinklight": {
+      "enabled": true,
+      "color": 16743512,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "enderscape:potted_bulb_flower": {
+      "enabled": true,
+      "color": 16743512,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "snowyspirit:glow_lights_white": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:glow_lights_light_gray": {
+      "enabled": true,
+      "color": 14735564,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:glow_lights_gray": {
+      "enabled": true,
+      "color": 13156532,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:glow_lights_black": {
+      "enabled": true,
+      "color": 10521720,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:glow_lights_brown": {
+      "enabled": true,
+      "color": 14721120,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:glow_lights_red": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:glow_lights_orange": {
+      "enabled": true,
+      "color": 16753226,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:glow_lights_yellow": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:glow_lights_lime": {
+      "enabled": true,
+      "color": 11071584,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:glow_lights_green": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:glow_lights_cyan": {
+      "enabled": true,
+      "color": 6349024,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:glow_lights_light_blue": {
+      "enabled": true,
+      "color": 9226495,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:glow_lights_blue": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:glow_lights_purple": {
+      "enabled": true,
+      "color": 11563248,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:glow_lights_magenta": {
+      "enabled": true,
+      "color": 15757536,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:glow_lights_pink": {
+      "enabled": true,
+      "color": 16752840,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:glow_lights_prismatic": {
+      "enabled": true,
+      "color": 16767136,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:wall_glow_lights_white": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:wall_glow_lights_light_gray": {
+      "enabled": true,
+      "color": 14735564,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:wall_glow_lights_gray": {
+      "enabled": true,
+      "color": 13156532,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:wall_glow_lights_black": {
+      "enabled": true,
+      "color": 10521720,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:wall_glow_lights_brown": {
+      "enabled": true,
+      "color": 14721120,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:wall_glow_lights_red": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:wall_glow_lights_orange": {
+      "enabled": true,
+      "color": 16753226,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:wall_glow_lights_yellow": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:wall_glow_lights_lime": {
+      "enabled": true,
+      "color": 11071584,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:wall_glow_lights_green": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:wall_glow_lights_cyan": {
+      "enabled": true,
+      "color": 6349024,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:wall_glow_lights_light_blue": {
+      "enabled": true,
+      "color": 9226495,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:wall_glow_lights_blue": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:wall_glow_lights_purple": {
+      "enabled": true,
+      "color": 11563248,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:wall_glow_lights_magenta": {
+      "enabled": true,
+      "color": 15757536,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:wall_glow_lights_pink": {
+      "enabled": true,
+      "color": 16752840,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:wall_glow_lights_prismatic": {
+      "enabled": true,
+      "color": 16767136,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:roped_glow_lights_white": {
+      "enabled": true,
+      "color": 16771528,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:roped_glow_lights_light_gray": {
+      "enabled": true,
+      "color": 14735564,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:roped_glow_lights_gray": {
+      "enabled": true,
+      "color": 13156532,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:roped_glow_lights_black": {
+      "enabled": true,
+      "color": 10521720,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:roped_glow_lights_brown": {
+      "enabled": true,
+      "color": 14721120,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:roped_glow_lights_red": {
+      "enabled": true,
+      "color": 16736328,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:roped_glow_lights_orange": {
+      "enabled": true,
+      "color": 16753226,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:roped_glow_lights_yellow": {
+      "enabled": true,
+      "color": 16765040,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:roped_glow_lights_lime": {
+      "enabled": true,
+      "color": 11071584,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:roped_glow_lights_green": {
+      "enabled": true,
+      "color": 7393376,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:roped_glow_lights_cyan": {
+      "enabled": true,
+      "color": 6349024,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:roped_glow_lights_light_blue": {
+      "enabled": true,
+      "color": 9226495,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:roped_glow_lights_blue": {
+      "enabled": true,
+      "color": 6979839,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:roped_glow_lights_purple": {
+      "enabled": true,
+      "color": 11563248,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:roped_glow_lights_magenta": {
+      "enabled": true,
+      "color": 15757536,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:roped_glow_lights_pink": {
+      "enabled": true,
+      "color": 16752840,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "snowyspirit:roped_glow_lights_prismatic": {
+      "enabled": true,
+      "color": 16767136,
+      "radius": 4.0,
+      "intensity": 0.3
+    },
+    "atmospheric:shimmering_passion_fruit_crate": {
+      "enabled": true,
+      "color": 16752384,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "immersive_furniture:furniture_entity": {
+      "enabled": true,
+      "color": 16760417,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "immersive_furniture:furniture_light": {
+      "enabled": true,
+      "color": 16760417,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "ascended_quark:ambrosium_lamp": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.47
+    },
+    "ascended_quark:holystone_furnace": {
+      "enabled": true,
+      "color": 11599103,
+      "radius": 10.0,
+      "intensity": 0.42
+    },
+    "ascended_quark:quicksoil_framed_glass": {
+      "enabled": true,
+      "color": 16771170,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "ascended_quark:quicksoil_framed_glass_pane": {
+      "enabled": true,
+      "color": 16771170,
+      "radius": 9.0,
+      "intensity": 0.38
+    },
+    "irons_spellbooks:scroll_forge": {
+      "enabled": true,
+      "color": 7995647,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "irons_spellbooks:arcane_anvil": {
+      "enabled": true,
+      "color": 11581695,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "irons_spellbooks:firefly_jar": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 6.0,
+      "intensity": 0.33
+    },
+    "irons_spellbooks:brazier": {
+      "enabled": true,
+      "color": 16770436,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "irons_spellbooks:brazier_soul": {
+      "enabled": true,
+      "color": 11140351,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "irons_spellbooks:cinderous_soul_rune": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "irons_spellbooks:mithril_ore": {
+      "enabled": true,
+      "color": 12316159,
+      "radius": 7.0,
+      "intensity": 0.35
+    },
+    "irons_spellbooks:deepslate_mithril_ore": {
+      "enabled": true,
+      "color": 12381951,
+      "radius": 7.0,
+      "intensity": 0.35
+    },
+    "irons_spellbooks:voidstone": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 7.0,
+      "intensity": 0.35
+    },
+    "irons_spellbooks:bone_vault": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "irons_spellbooks:cinderous_vault": {
+      "enabled": true,
+      "color": 16764871,
+      "radius": 10.0,
+      "intensity": 0.4
+    },
+    "betterarcheology:villager_fossil": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "betterarcheology:growth_totem": {
+      "enabled": true,
+      "color": 16775579,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "betterarcheology:radiance_totem": {
+      "enabled": true,
+      "color": 16775823,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "etcetera:iridescent_lantern": {
+      "enabled": true,
+      "color": 16763074,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "etcetera:squid_lamp": {
+      "enabled": true,
+      "color": 6422487,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "etcetera:wall_squid_lamp": {
+      "enabled": true,
+      "color": 6422487,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "etcetera:light_bulb": {
+      "enabled": true,
+      "color": 7917311,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "etcetera:tinted_light_bulb": {
+      "enabled": true,
+      "color": 16769720,
+      "radius": 8.0,
+      "intensity": 0.37
+    },
+    "etcetera:redstone_wire_torch": {
+      "enabled": true,
+      "color": 16746504,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "etcetera:redstone_wire_wall_torch": {
+      "enabled": true,
+      "color": 16746504,
+      "radius": 6.0,
+      "intensity": 0.32
+    },
+    "amendments:eternal_starlight/wall_amaramber_lantern": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:mcwlights/wall_bell_lantern": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:suppsquared/wall_brass_lantern": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:enderscape/wall_bulb_lantern": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:mcwlights/wall_chain_lantern": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:wall_copper_lantern": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:suppsquared/wall_copper_lantern": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:mcwlights/wall_covered_lantern": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:suppsquared/wall_crimson_lantern": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:mcwlights/wall_cross_lantern": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:eternal_starlight/wall_eternal_ice_lantern": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:wall_exposed_copper_lantern": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:mcwlights/wall_festive_lantern": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:eternal_starlight/wall_haze_ice_lantern": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:wall_lantern": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:wall_oxidized_copper_lantern": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:supplementaries/wall_redstone_lantern": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:hexalia/wall_salt_lamp": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:tf_dnv/wall_shroom_lantern": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:deep_aether/wall_skyjade_lantern": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:wall_soul_lantern": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:tf_dnv/wall_steeleaf_lantern": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:mcwlights/wall_striped_lantern": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:mcwlights/wall_tavern_lantern": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:wall_waxed_copper_lantern": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:wall_waxed_exposed_copper_lantern": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:wall_waxed_oxidized_copper_lantern": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:wall_waxed_weathered_copper_lantern": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    },
+    "amendments:wall_weathered_copper_lantern": {
+      "enabled": true,
+      "color": 16758888,
+      "radius": 12.0,
+      "intensity": 0.45
+    }
+  }
+}

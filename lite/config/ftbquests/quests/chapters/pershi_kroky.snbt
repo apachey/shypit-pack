@@ -1,0 +1,108 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pershi_kroky"
+	group: ""
+	icon: { id: "minecraft:crafting_table", count: 1 }
+	id: "66DAC2075C3EFF19"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6B1D953FC3788910"
+			x: -6.0d
+			y: 0.0d
+			dependencies: []
+			tasks: [{ id: "2D81896F6B22F511", type: "checkmark" }]
+			rewards: [{ id: "39B23140E94B3B16", type: "xp", xp: 5 }]
+		}
+		{
+			id: "40AF8185F731E1A4"
+			x: -4.0d
+			y: -2.0d
+			dependencies: ["6B1D953FC3788910"]
+			tasks: [{ id: "7DB06BD57800B8E7", type: "checkmark" }]
+			rewards: [{ id: "4547FF2C3C57D391", type: "xp", xp: 10 }]
+		}
+		{
+			id: "43199DE26BC45271"
+			x: -4.0d
+			y: 0.0d
+			dependencies: ["6B1D953FC3788910"]
+			tasks: [{ id: "16F5CF0062A7D753", type: "item", item: { id: "minecraft:crafting_table", count: 1 }, count: 1L }]
+			rewards: [{ id: "3027D3C676D1231D", type: "xp", xp: 10 }, { id: "36B000359974A8D0", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 3 }]
+		}
+		{
+			id: "1B3526730E73F65F"
+			x: -2.0d
+			y: 0.0d
+			dependencies: ["43199DE26BC45271"]
+			tasks: [{ id: "22D88394D602404C", type: "item", item: { id: "minecraft:wooden_pickaxe", count: 1 }, count: 1L }]
+			rewards: [{ id: "7DA4DD21BDA4ED20", type: "xp", xp: 10 }]
+		}
+		{
+			id: "7D7932CC22A0EBC8"
+			x: 0.0d
+			y: 0.0d
+			dependencies: ["1B3526730E73F65F"]
+			tasks: [{ id: "413368C16D6D3827", type: "item", item: { id: "minecraft:stone_pickaxe", count: 1 }, count: 1L }]
+			rewards: [{ id: "2F9E3BB9645BCAEA", type: "xp", xp: 10 }, { id: "211036B19CBD987A", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8 }]
+		}
+		{
+			id: "5C8585E7558392D3"
+			x: 0.0d
+			y: 2.0d
+			dependencies: ["7D7932CC22A0EBC8"]
+			tasks: [{ id: "774F99CD2BB78BDC", type: "item", item: { id: "minecraft:furnace", count: 1 }, count: 1L }]
+			rewards: [{ id: "7440548D09F378FB", type: "xp", xp: 10 }]
+		}
+		{
+			id: "26A354E04A1870CE"
+			x: 2.0d
+			y: 2.0d
+			dependencies: ["5C8585E7558392D3"]
+			tasks: [{ id: "4641CC3683BB3399", type: "item", item: { id: "minecraft:charcoal", count: 1 }, count: 2L }]
+			rewards: [{ id: "2E949E7D3538AC9E", type: "xp", xp: 10 }]
+		}
+		{
+			id: "1084BECF1F36FB5B"
+			x: 4.0d
+			y: 2.0d
+			dependencies: ["26A354E04A1870CE"]
+			tasks: [{ id: "0FA339DAD0AB00E7", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 8L }]
+			rewards: [{ id: "53737D9A25B6A224", type: "xp", xp: 10 }]
+		}
+		{
+			id: "40F0D6E70DA0D72F"
+			x: -2.0d
+			y: 2.0d
+			dependencies: ["43199DE26BC45271"]
+			tasks: [{ id: "1D48BE215B452467", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 3L }]
+			rewards: [{ id: "1B246875938AF4E9", type: "xp", xp: 10 }]
+		}
+		{
+			id: "43774B45E7ACC875"
+			x: 2.0d
+			y: 0.0d
+			dependencies: ["7D7932CC22A0EBC8"]
+			tasks: [{ id: "3A75EB29F147B351", type: "item", item: { id: "minecraft:white_bed", count: 1 }, count: 1L }]
+			rewards: [{ id: "11E78DE11DBAFF9E", type: "xp", xp: 10 }]
+		}
+		{
+			id: "574898C4A24EE408"
+			x: 4.0d
+			y: 0.0d
+			dependencies: ["43774B45E7ACC875", "5C8585E7558392D3"]
+			tasks: [{ id: "09CCCA1EE3BB576D", type: "item", item: { id: "minecraft:iron_ingot", count: 1 }, count: 3L }]
+			rewards: [{ id: "192270FC39DA91CB", type: "xp", xp: 15 }]
+		}
+		{
+			id: "2DCFC23646C12165"
+			x: 6.0d
+			y: 0.0d
+			dependencies: ["574898C4A24EE408"]
+			tasks: [{ id: "3342A78602E31A02", type: "item", item: { id: "minecraft:iron_chestplate", count: 1 }, count: 1L }]
+			rewards: [{ id: "493783B03A5441C3", type: "xp", xp: 25 }]
+		}
+	]
+}

@@ -1,0 +1,13 @@
+name = "Shypit Lite"
+author = "Shypit"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "1d7691c4d6efd5db23c0f37dfb1e35474ba985398cb703f7865e053dc35677d9"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.267"
