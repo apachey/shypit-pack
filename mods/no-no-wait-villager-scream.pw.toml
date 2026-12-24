@@ -1,0 +1,13 @@
+name = "No No Wait Villager Scream"
+filename = "nowaitvillagerscream-1.0.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XnUUFGWJ/versions/4evKRYDI/nowaitvillagerscream-1.0.6.jar"
+hash-format = "sha512"
+hash = "dd485a508b171a8c90e80d87f333323fa1ead59e3a61de617b6ea1ec62f3077790b18c47826d1bf636eb5e50d496905cb54cbc8559974057f10905cc0ebd19a3"
+
+[update]
+[update.modrinth]
+mod-id = "XnUUFGWJ"
+version = "4evKRYDI"

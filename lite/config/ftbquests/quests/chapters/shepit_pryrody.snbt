@@ -1,0 +1,204 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "shepit_pryrody"
+	group: ""
+	icon: {
+		id: "hexalia:herb_jar"
+	}
+	id: "25C7CE4A10A20C65"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4997E9067FB53DDE"
+			rewards: [
+				{
+					id: "3B421276E1BFF33C"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 16
+					id: "5C469777DAD045C9"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "3CFD7F72A4C338C4"
+				item: { count: 1, id: "hexalia:lavender" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4997E9067FB53DDE"]
+			id: "3BD2341381C7EA8C"
+			rewards: [
+				{
+					id: "0890ED9DFB378D21"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 8
+					id: "08019CE559D28777"
+					item: {
+						count: 1
+						id: "minecraft:glass_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "180C8267F21D33F5"
+				item: { count: 1, id: "hexalia:herb_jar" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4997E9067FB53DDE"]
+			id: "39415D09215FDA2F"
+			rewards: [
+				{
+					id: "3B03598B4E01B1F6"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 2
+					id: "4BBB79E8DC82649A"
+					item: {
+						count: 1
+						id: "minecraft:honey_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "40DAD9D6B21C723D"
+				item: { count: 1, id: "hexalia:ladle" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["39415D09215FDA2F"]
+			id: "1BB5960BD2BF1150"
+			rewards: [
+				{
+					id: "40461748E438BFA3"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 4
+					id: "5B3BF47C63D18784"
+					item: {
+						count: 1
+						id: "minecraft:glowstone_dust"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6231589D629FB9F4"
+				item: { count: 1, id: "hexalia:brew_of_homestead" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3BD2341381C7EA8C"]
+			id: "07F98E19E3B331A8"
+			rewards: [
+				{
+					id: "1D2D52BED6358768"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 8
+					id: "7A23857ACD17CCBD"
+					item: {
+						count: 1
+						id: "minecraft:feather"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6AE8483BFAC31AC4"
+				item: { count: 1, id: "hexalia:dreamcatcher" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["07F98E19E3B331A8"]
+			id: "5B00353919080369"
+			rewards: [
+				{
+					id: "10211296F979B078"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 8
+					id: "749663B3E1C12207"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6E6F500DA366B5F9"
+				item: { count: 1, id: "hexalia:censer" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1BB5960BD2BF1150"]
+			id: "700E7C190E10A9F7"
+			rewards: [
+				{
+					id: "322DD3E386FB88B2"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 2
+					id: "19D3C37F25FCEF28"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "38E7BC51EDE23DF3"
+				item: { count: 1, id: "hexalia:celestial_bloom" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+	]
+}

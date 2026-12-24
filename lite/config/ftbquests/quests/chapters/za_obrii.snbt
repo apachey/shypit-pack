@@ -1,0 +1,225 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "za_obrii"
+	group: ""
+	icon: {
+		id: "explorerscompass:explorerscompass"
+	}
+	id: "504056BDF1648FD9"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "354332E089F1CAE8"
+			rewards: [
+				{
+					id: "1CCEF0897D3A7FEA"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 8
+					id: "42F1082B9CDDC0DF"
+					item: {
+						count: 1
+						id: "minecraft:paper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "65E1D6A888CDC66A"
+				item: { count: 1, id: "minecraft:filled_map" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			id: "2D504EFCF0462A28"
+			rewards: [
+				{
+					id: "7E227587ED762943"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 2
+					id: "41E0A71BAF3654E8"
+					item: {
+						count: 1
+						id: "minecraft:oak_sign"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "693432184BBC58A7"
+				item: { count: 1, id: "via_romana:charting_map" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["354332E089F1CAE8"]
+			id: "170E582FEC955DC1"
+			rewards: [
+				{
+					id: "0C408B178191FD17"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 4
+					id: "1F0D06CF8AF62FAB"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0DD56A83FB25B78C"
+				item: { count: 1, id: "naturescompass:naturescompass" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["170E582FEC955DC1"]
+			id: "758F5A55753967E1"
+			rewards: [
+				{
+					id: "147D98B51708BD97"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 2
+					id: "3D4465FDED940FBB"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0806EEEAD55583E2"
+				item: { count: 1, id: "explorerscompass:explorerscompass" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2D504EFCF0462A28"]
+			id: "7655D3B8D7325A8E"
+			rewards: [
+				{
+					id: "77D55DCDC38E9FF5"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 2
+					id: "0A5B86319A832583"
+					item: {
+						count: 1
+						id: "minecraft:phantom_membrane"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "594E330FE8DF09FE"
+				item: { count: 1, id: "vc_gliders:paraglider_wood" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["758F5A55753967E1"]
+			id: "6C5A79449500ECAD"
+			rewards: [
+				{
+					id: "5BE05516F467F58A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					count: 4
+					id: "1C3399BF3109FAC2"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "60EEF18EF4CD3DA3"
+				item: { components: { "minecraft:custom_data": { shypit_tag: "smallships:cogs" } }, count: 1, id: "smallships:oak_cog" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7655D3B8D7325A8E"]
+			id: "4214E6E601A10A98"
+			rewards: [
+				{
+					id: "0CBB29482C546FF1"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 3
+					id: "3B442515D31C441F"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2D3798063E765032"
+				item: { count: 1, id: "immersive_aircraft:airship" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			id: "74F3698932AB87DE"
+			rewards: [
+				{
+					id: "315A963B8DCD325F"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 2
+					id: "2CCFC8749F768E64"
+					item: { count: 1, id: "exposure:photograph_frame" }
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7EF762019F239651"
+				item: { count: 1, id: "exposure:photograph" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.0d
+		}
+	]
+}

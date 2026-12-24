@@ -1,0 +1,13 @@
+name = "Icy's Lib"
+filename = "icys_lib-neoforge-1.21.1-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2a52963f1940882517e222f5615bc29173d30cf1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9509844
+project-id = 1756391

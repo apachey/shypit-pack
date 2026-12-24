@@ -1,0 +1,559 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mystetstvo_nemozhlyvoho"
+	group: ""
+	icon: {
+		id: "thaumaturge:thaumonomicon"
+	}
+	id: "3533BA7377661FC8"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "64A4A915C254FE73"
+			rewards: [
+				{
+					id: "73E9AFFA5F808524"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 8
+					id: "71556625B7D4B32D"
+					item: {
+						count: 1
+						id: "minecraft:lapis_lazuli"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6F5595CBC1AA0C81"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			id: "2D2E08DBD3A86A33"
+			rewards: [
+				{
+					id: "0D62293FEDF049D6"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 4
+					id: "5EBA1C50FC6C15AA"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "001CC7D9325ADC77"
+				item: { count: 1, id: "ars_nouveau:novice_spell_book" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2D2E08DBD3A86A33"]
+			id: "2E6D6409B7827247"
+			rewards: [
+				{
+					id: "15ACBDB5F12D1CBE"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 8
+					id: "0DFFA14C446E4AD2"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "7E98643F44DF3939"
+				item: { count: 1, id: "ars_nouveau:source_gem" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2E6D6409B7827247"]
+			id: "0F6FE50863364474"
+			rewards: [
+				{
+					id: "76525BCF4B36638D"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 4
+					id: "56BA15643111C5EF"
+					item: {
+						count: 1
+						id: "ars_nouveau:blank_parchment"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6DA28382DF7AA870"
+				item: { count: 1, id: "ars_nouveau:scribes_table" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0F6FE50863364474"]
+			id: "407CB34A4DD48377"
+			rewards: [
+				{
+					id: "61BBAFB85154A7E0"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 4
+					id: "3EE54C3BE5E7AC32"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2AF1468FC6E41387"
+				item: { count: 1, id: "ars_nouveau:source_jar" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["407CB34A4DD48377"]
+			id: "00F38459E5E41CF4"
+			rewards: [
+				{
+					id: "69C010D40E06B333"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 4
+					id: "72A69BB624F1CBC7"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4386D06B7C719DA7"
+				item: { count: 1, id: "ars_nouveau:familiar_starbuncle" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -3.0d
+		}
+		{
+			id: "7FD2ACBA992457AE"
+			rewards: [
+				{
+					id: "702C7A60384E0BA3"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 2
+					id: "0B36D1733989389A"
+					item: {
+						count: 1
+						id: "irons_spellbooks:common_ink"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "77CAE0293BDBDBE0"
+				item: { count: 1, id: "irons_spellbooks:scroll" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7FD2ACBA992457AE"]
+			id: "4C3F57051EDF1D89"
+			rewards: [
+				{
+					id: "18C7276AD4E5189A"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 4
+					id: "24D8D9C144292379"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_essence"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "56A1CAC543648674"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 5, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:copper_spell_book" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4C3F57051EDF1D89"]
+			id: "43A97D3CC5690B53"
+			rewards: [
+				{
+					id: "59AC5126FE85BDBD"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 2
+					id: "3C926ECC093CF48C"
+					item: {
+						count: 1
+						id: "minecraft:glow_ink_sac"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "22B72700AB74E2B5"
+				item: { count: 1, id: "irons_spellbooks:common_ink" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["43A97D3CC5690B53"]
+			id: "2FB25F041DFBF2C9"
+			rewards: [
+				{
+					id: "19111F55D624CCC9"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 8
+					id: "47769172D5265856"
+					item: {
+						count: 1
+						id: "minecraft:lapis_lazuli"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "502371AECA8C0B5B"
+				item: { count: 1, id: "irons_spellbooks:arcane_essence" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2FB25F041DFBF2C9"]
+			id: "6DAAC1B3275FF966"
+			rewards: [
+				{
+					id: "4383BC0BF817FA46"
+					type: "xp"
+					xp: 25
+				}
+				{
+					count: 2
+					id: "1E931015BE28CC8D"
+					item: {
+						count: 1
+						id: "irons_spellbooks:uncommon_ink"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "35D7236CEED33AC0"
+				item: { count: 1, id: "irons_spellbooks:scroll_forge" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -1.0d
+		}
+		{
+			id: "76C0031B1A4497D9"
+			rewards: [
+				{
+					id: "503A42BC62989A36"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 8
+					id: "12488AA0EF713C25"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5954109BD5E7EBD9"
+				item: { count: 1, id: "thaumaturge:thaumonomicon" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["76C0031B1A4497D9"]
+			id: "03AC678A8FB03432"
+			rewards: [
+				{
+					id: "4B3B92C8CB91205F"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 4
+					id: "6F6D0CF6A765704C"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2FE0EC3BF0EDF191"
+				item: { count: 1, id: "thaumaturge:wand" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["03AC678A8FB03432"]
+			id: "3FBB7DFC3DB905B1"
+			rewards: [
+				{
+					id: "724EB2E51F72EDCA"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7A0CAD1190E02D3B"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "23C1905A2660FED8"
+				item: { count: 1, id: "thaumaturge:focal_manipulator" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3FBB7DFC3DB905B1"]
+			id: "4D8D188482BFD2FB"
+			rewards: [
+				{
+					id: "0383F35474BCE7A7"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 2
+					id: "3554E8728C8100D8"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1E2A988172B2081C"
+				item: { count: 1, id: "thaumaturge:focus_1" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4D8D188482BFD2FB"]
+			id: "7F707D54D144A2FE"
+			rewards: [
+				{
+					id: "079C057BB1F72C50"
+					type: "xp"
+					xp: 25
+				}
+				{
+					count: 8
+					id: "5BE0E6FB45FC77C9"
+					item: {
+						count: 1
+						id: "minecraft:glowstone_dust"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "17386A2CAE9F40A1"
+				item: { count: 1, id: "thaumaturge:crucible" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			id: "1CD492AA355EF018"
+			rewards: [
+				{
+					id: "14A18D979B5813D1"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 16
+					id: "0D4C7EBFC8F6C1B6"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7559E1399D043774"
+				item: { count: 1, id: "hexalia:mortar_and_pestle" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1CD492AA355EF018"]
+			id: "6FFDB89C4D9A2AE9"
+			rewards: [
+				{
+					id: "08CC6ECD365CEF5C"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 4
+					id: "0CD37D41053479D3"
+					item: {
+						count: 1
+						id: "minecraft:glowstone_dust"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "311345A64216F96C"
+				item: { count: 1, id: "hexalia:spirit_powder" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6FFDB89C4D9A2AE9"]
+			id: "5D35335EC6C16CE1"
+			rewards: [
+				{
+					id: "0A0C7F4D73D51355"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 8
+					id: "12D2521F830040C1"
+					item: {
+						count: 1
+						id: "minecraft:glass_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6C1713382C8BD20A"
+				item: { count: 1, id: "hexalia:small_cauldron" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			id: "01943825F70CD4C1"
+			rewards: [
+				{
+					id: "7267676166A8A603"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 4
+					id: "7194B4282285BBCB"
+					item: { count: 1, id: "minecraft:redstone" }
+					type: "item"
+				}
+				{
+					count: 1
+					id: "34ABF3A5857C19E7"
+					item: { count: 1, id: "minecraft:flint" }
+					type: "item"
+				}
+				{
+					count: 1
+					id: "2F262B418A0638B4"
+					item: { count: 1, id: "minecraft:bowl" }
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 1L
+				id: "291BBA1F75D61326"
+				item: { count: 1, id: "thaumaturge:essentia_crystal" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 2.0d
+		}
+	]
+}

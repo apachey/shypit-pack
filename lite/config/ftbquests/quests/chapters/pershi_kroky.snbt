@@ -1,0 +1,365 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pershi_kroky"
+	group: ""
+	icon: {
+		id: "minecraft:crafting_table"
+	}
+	id: "66DAC2075C3EFF19"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6B1D953FC3788910"
+			rewards: [
+				{
+					id: "39B23140E94B3B16"
+					type: "xp"
+					xp: 5
+				}
+				{
+					count: 3
+					id: "5910EBAE40B3313E"
+					item: {
+						count: 1
+						id: "minecraft:apple"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2D81896F6B22F511"
+				type: "checkmark"
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			id: "40AF8185F731E1A4"
+			rewards: [
+				{
+					id: "4547FF2C3C57D391"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 4
+					id: "0289A9AE5810145F"
+					item: {
+						count: 1
+						id: "minecraft:apple"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7DB06BD57800B8E7"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			id: "43199DE26BC45271"
+			rewards: [
+				{
+					id: "3027D3C676D1231D"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 3
+					id: "36B000359974A8D0"
+					item: {
+						count: 1
+						id: "minecraft:baked_potato"
+					}
+					type: "item"
+				}
+				{
+					id: "410BD7DF453CFD32"
+					item: {
+						count: 1
+						id: "minecraft:shield"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "16F5CF0062A7D753"
+				item: { count: 1, id: "minecraft:crafting_table" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["43199DE26BC45271"]
+			id: "1B3526730E73F65F"
+			rewards: [
+				{
+					id: "7DA4DD21BDA4ED20"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 8
+					id: "7533214E5F0285B6"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "22D88394D602404C"
+				item: { count: 1, id: "minecraft:wooden_pickaxe" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1B3526730E73F65F"]
+			id: "7D7932CC22A0EBC8"
+			rewards: [
+				{
+					id: "2F9E3BB9645BCAEA"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 8
+					id: "211036B19CBD987A"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "413368C16D6D3827"
+				item: { count: 1, id: "minecraft:stone_pickaxe" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7932CC22A0EBC8"]
+			id: "5C8585E7558392D3"
+			rewards: [
+				{
+					id: "7440548D09F378FB"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 3
+					id: "7975AD2107D97440"
+					item: {
+						count: 1
+						id: "minecraft:raw_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "774F99CD2BB78BDC"
+				item: { count: 1, id: "minecraft:furnace" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5C8585E7558392D3"]
+			id: "26A354E04A1870CE"
+			rewards: [
+				{
+					id: "2E949E7D3538AC9E"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 8
+					id: "31F2AD2A157BEE45"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "4641CC3683BB3399"
+				item: { count: 1, id: "minecraft:charcoal" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["26A354E04A1870CE"]
+			id: "1084BECF1F36FB5B"
+			rewards: [
+				{
+					id: "53737D9A25B6A224"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "0BAB0E73B691B96D"
+					item: {
+						count: 1
+						id: "minecraft:lantern"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "0FA339DAD0AB00E7"
+				item: { count: 1, id: "minecraft:torch" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["43199DE26BC45271"]
+			id: "40F0D6E70DA0D72F"
+			rewards: [
+				{
+					id: "1B246875938AF4E9"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 4
+					id: "5F479743711C68B1"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 3L
+				id: "1D48BE215B452467"
+				item: { count: 1, id: "minecraft:bread" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7D7932CC22A0EBC8"]
+			id: "43774B45E7ACC875"
+			rewards: [
+				{
+					id: "11E78DE11DBAFF9E"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 4
+					id: "08D26C344167DB3D"
+					item: { count: 1, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3A75EB29F147B351"
+				item: { components: { "minecraft:custom_data": { shypit_tag: "minecraft:beds" } }, count: 1, id: "minecraft:white_bed" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5C8585E7558392D3"]
+			id: "574898C4A24EE408"
+			rewards: [
+				{
+					id: "192270FC39DA91CB"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "643A5F59845CC653"
+					item: {
+						count: 1
+						id: "minecraft:bucket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 3L
+				id: "09CCCA1EE3BB576D"
+				item: { count: 1, id: "minecraft:iron_ingot" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["574898C4A24EE408"]
+			id: "2DCFC23646C12165"
+			rewards: [
+				{
+					id: "493783B03A5441C3"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2CC70935F5215338"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3342A78602E31A02"
+				item: { count: 1, id: "minecraft:iron_chestplate" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["574898C4A24EE408"]
+			id: "729B4D44518AFBAD"
+			rewards: [
+				{
+					id: "0ED71558009000DA"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 2
+					id: "1667CE8781C42AFE"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 1L
+				id: "662514E9D52058A6"
+				item: { count: 1, id: "minecraft:iron_pickaxe" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+	]
+}

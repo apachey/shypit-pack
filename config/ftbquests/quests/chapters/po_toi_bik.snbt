@@ -1,0 +1,179 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "po_toi_bik"
+	group: ""
+	icon: {
+		id: "minecraft:ender_eye"
+	}
+	id: "57991956ADA931E1"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "57F3195490A61BA4"
+			rewards: [
+				{
+					id: "2D83725A52827227"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 4
+					id: "6AE10351A3BEA712"
+					item: {
+						count: 1
+						id: "minecraft:obsidian"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3B3270EA65CA1846"
+				item: { count: 1, id: "minecraft:flint_and_steel" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["57F3195490A61BA4"]
+			id: "3BC8E1E56A55916A"
+			rewards: [
+				{
+					id: "1AC184417B7413CF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "115B8FD8F72E39EA"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "6763FB95029115BE"
+				item: { count: 1, id: "aether:ambrosium_shard" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["57F3195490A61BA4"]
+			id: "10FD3CC128A2E0AD"
+			rewards: [
+				{
+					id: "551E4871A009AECD"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 2
+					id: "6C5A0F0310F34EA1"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "404E0FAFFCA04615"
+				item: { count: 1, id: "twilightforest:naga_scale" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["10FD3CC128A2E0AD"]
+			id: "6F0269B0B0A39BB2"
+			rewards: [
+				{
+					id: "0A462A0F44E53CE1"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 16
+					id: "2B2ACD118B1DEF38"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "25D86D5F25A0368E"
+				item: { count: 1, id: "twilightforest:raven_feather" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["57F3195490A61BA4"]
+			id: "50DF99A7914CC1DB"
+			rewards: [
+				{
+					id: "705B7CDD670E32D6"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 2
+					id: "5454D94E9E923E8A"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0EC12FD4446F5004"
+				item: { count: 1, id: "eternal_starlight:seeking_eye" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"6F0269B0B0A39BB2"
+				"3BC8E1E56A55916A"
+			]
+			id: "08A990BFF4E8D306"
+			rewards: [
+				{
+					id: "70DD02E8CB55775C"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 3
+					id: "7C64043606F1F97A"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "79BF33F5E548946A"
+				item: { count: 1, id: "minecraft:ender_eye" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+}

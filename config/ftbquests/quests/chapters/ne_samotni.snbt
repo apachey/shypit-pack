@@ -1,0 +1,208 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ne_samotni"
+	group: ""
+	icon: {
+		id: "minecraft:cake"
+	}
+	id: "5221F0E2D44DBC4E"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "634FBCA99A240046"
+			rewards: [
+				{
+					id: "70D4A3854CA95477"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 4
+					id: "10E144C2E48D45CF"
+					item: {
+						count: 1
+						id: "minecraft:book"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "508A62C71A7A9793"
+				item: { count: 1, id: "minecraft:writable_book" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["634FBCA99A240046"]
+			id: "328F64F5FB897CE2"
+			rewards: [
+				{
+					id: "19F78BFBDEC320E6"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 2
+					id: "59D08715F223B49E"
+					item: {
+						count: 1
+						id: "minecraft:lead"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0603E302F77B5414"
+				item: { count: 1, id: "minecraft:name_tag" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["634FBCA99A240046"]
+			id: "208FAEF3C378C8DE"
+			rewards: [
+				{
+					id: "7963D1ECD36D680A"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 4
+					id: "31CF107D55DA1089"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "26048849CB4D6A19"
+				item: { count: 1, id: "minecraft:bell" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["208FAEF3C378C8DE"]
+			id: "122D7591518852DB"
+			rewards: [
+				{
+					id: "1A2EA7C8111116A9"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3DF70DB61EB7CED1"
+					item: {
+						count: 1
+						id: "minecraft:music_disc_cat"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6504FFF14CD1A4D2"
+				item: { count: 1, id: "minecraft:jukebox" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["328F64F5FB897CE2"]
+			id: "2FE4D6D6E87FA1C0"
+			rewards: [
+				{
+					id: "511754BCED8B030D"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 8
+					id: "20A9FC5ABEA93314"
+					item: {
+						count: 1
+						id: "minecraft:cookie"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4E420C3FAAA31FC0"
+				item: { count: 1, id: "minecraft:cake" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"2FE4D6D6E87FA1C0"
+				"122D7591518852DB"
+			]
+			id: "77C8EC5A4853834E"
+			rewards: [
+				{
+					id: "6731942A76491251"
+					type: "xp"
+					xp: 25
+				}
+				{
+					count: 8
+					id: "0726193988B5638D"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7C1BB6D88A4F634A"
+				item: { count: 1, id: "minecraft:goat_horn" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "458E580A7EDFD4B9"
+			rewards: [
+				{
+					id: "04A9874FB2EED6AA"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 8
+					id: "71CD3934AA78310B"
+					item: { count: 1, id: "minecraft:cookie" }
+					type: "item"
+				}
+				{
+					count: 8
+					id: "15249B0876B21EDF"
+					item: { count: 1, id: "minecraft:paper" }
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 1L
+				id: "7D36D38F341EA170"
+				item: { components: { "minecraft:custom_data": { shypit_tag: "supplementaries:presents" } }, count: 1, id: "supplementaries:present" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.0d
+		}
+	]
+}

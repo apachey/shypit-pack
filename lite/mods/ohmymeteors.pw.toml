@@ -1,0 +1,13 @@
+name = "Oh My, Meteors! - A meteorites mod"
+filename = "ohmymeteors-1.6.1+1.21+neo.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/O9ayDkK0/versions/6BH6fApu/ohmymeteors-1.6.1%2B1.21%2Bneo.jar"
+hash-format = "sha512"
+hash = "db0a906315dca9c332eacb2f4438ba4abc259b8b8d02b606d00635f334c1c540bc1367cbbaaa0fec73f1ed79a7623b52da8165708ee8c0054302f873b3424a63"
+
+[update]
+[update.modrinth]
+mod-id = "O9ayDkK0"
+version = "6BH6fApu"

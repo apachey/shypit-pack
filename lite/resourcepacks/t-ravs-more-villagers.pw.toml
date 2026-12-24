@@ -1,0 +1,13 @@
+name = "T-Rav's More Villagers"
+filename = "T-Rav's More Villagers.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/GOGy9OPm/versions/9T4eIUf0/T-Rav%27s%20More%20Villagers.zip"
+hash-format = "sha512"
+hash = "6cd15e928422281fb262f6d415a0f380923c732c0fdd6f49114c9f87e3a8188432caf3a111a32398ead731da321718ace53ba5b91c4665ae18e94546af0127b1"
+
+[update]
+[update.modrinth]
+mod-id = "GOGy9OPm"
+version = "9T4eIUf0"

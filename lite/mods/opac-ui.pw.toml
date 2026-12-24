@@ -1,0 +1,13 @@
+name = "OPAC-UI"
+filename = "opacui-neoforge-1.21.1-1.2.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/PriJM6Wm/versions/O0tbQVbq/opacui-neoforge-1.21.1-1.2.0.jar"
+hash-format = "sha512"
+hash = "38de773079432fe254bcefd0f936249a00b45efa164e88c09219ff7a3bf1fab9fbd2371d1bd1881567aae5eb51eb018ac0d3a814c97bfaa12c5ed69458b60e65"
+
+[update]
+[update.modrinth]
+mod-id = "PriJM6Wm"
+version = "O0tbQVbq"

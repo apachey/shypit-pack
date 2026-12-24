@@ -1,0 +1,176 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "slidy_mynuloho"
+	group: ""
+	icon: {
+		id: "minecraft:brush"
+	}
+	id: "431D27A685CA5CC0"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1B6F581DE5FE72A3"
+			rewards: [
+				{
+					id: "69252B01CC97ED4F"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 8
+					id: "147225448638C483"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "182066F3A992B19C"
+				item: { count: 1, id: "minecraft:brush" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1B6F581DE5FE72A3"]
+			id: "5A83748FBAFC3F6B"
+			rewards: [
+				{
+					id: "53B30892DCF2ED48"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 4
+					id: "56EBE64D6C5DF9C2"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0B0480C08487F5BF"
+				item: { count: 1, id: "minecraft:decorated_pot" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1B6F581DE5FE72A3"]
+			id: "57E70A7E8908A328"
+			rewards: [
+				{
+					id: "68DF57211D473B18"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 4
+					id: "3B6E7FE586FE03E9"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "044C0DE1503CDE01"
+				item: { count: 1, id: "betterarcheology:iron_brush" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["57E70A7E8908A328"]
+			id: "62FAFDB36064CA58"
+			rewards: [
+				{
+					id: "5E90DB087555F4F0"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 6
+					id: "5D8D409286B8F9F0"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "588B12CBFFD31D81"
+				item: { count: 1, id: "betterarcheology:unidentified_artifact" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["62FAFDB36064CA58"]
+			id: "25AAE7694124EBE6"
+			rewards: [
+				{
+					id: "701BE3C37ED110B5"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 4
+					id: "49543A01B4802304"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2C00AE33AD152787"
+				item: { count: 1, id: "betterarcheology:archeology_table" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5A83748FBAFC3F6B"]
+			id: "3C689AA05DDF25DE"
+			rewards: [
+				{
+					id: "5B844E05949EE11F"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 2
+					id: "6B280B7F1DA6C072"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3A2B3D33FF199B3B"
+				item: { count: 1, id: "betterarcheology:villager_fossil" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+	]
+}

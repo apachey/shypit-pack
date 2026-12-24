@@ -1,0 +1,256 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "dim_sered_lisiv"
+	group: ""
+	icon: {
+		id: "minecraft:oak_sapling"
+	}
+	id: "153157E6C73BC379"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1AE0F7F3D6980803"
+			rewards: [
+				{
+					id: "6A54C835C0621246"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 4
+					id: "3B7514A8EF5C8888"
+					item: {
+						count: 1
+						id: "minecraft:cooked_porkchop"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1609CA6FFA0D9177"
+				item: { count: 1, id: "minecraft:campfire" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1AE0F7F3D6980803"]
+			id: "27D3DE53B171309A"
+			rewards: [
+				{
+					id: "2D211CE03038990D"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 2
+					id: "00F7E76BD0807BF2"
+					item: {
+						count: 1
+						id: "minecraft:lantern"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "2471F1AECF8106BC"
+				item: { count: 1, id: "minecraft:torch" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1AE0F7F3D6980803"]
+			id: "577B2E394E88C26C"
+			rewards: [
+				{
+					id: "7D341E20A9461594"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "26F76F908602686D"
+					item: {
+						count: 1
+						id: "minecraft:clock"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "53BE8817911C99BF"
+				item: { components: { "minecraft:custom_data": { shypit_tag: "minecraft:beds" } }, count: 1, id: "minecraft:white_bed" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["577B2E394E88C26C"]
+			id: "796A26AA7AA46929"
+			rewards: [
+				{
+					id: "59B16E23290EC8DB"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 4
+					id: "64BED27FF6CE691C"
+					item: {
+						count: 1
+						id: "farmersdelight:tomato_seeds"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "083F906A91627FFF"
+				item: { count: 1, id: "farmersdelight:cooking_pot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["27D3DE53B171309A"]
+			id: "556489A429938FD4"
+			rewards: [
+				{
+					id: "25A0B7E02CCB702C"
+					type: "xp"
+					xp: 15
+				}
+				{
+					count: 2
+					id: "46875AA413489EE0"
+					item: {
+						count: 1
+						id: "minecraft:barrel"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5D42C00C7A6AE680"
+				item: { components: { "minecraft:custom_data": { shypit_tag: "handcrafted:tables" } }, count: 1, id: "handcrafted:oak_table" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["556489A429938FD4"]
+			id: "01728D78D80C9F7E"
+			rewards: [
+				{
+					id: "669C1139EE1C8A41"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 8
+					id: "2035A2AC1831C193"
+					item: {
+						count: 1
+						id: "minecraft:leather"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "00A9321DB300FD8E"
+				item: { count: 1, id: "travelersbackpack:standard" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["796A26AA7AA46929"]
+			id: "4B44304F44D51731"
+			rewards: [
+				{
+					id: "23B0485110CC815A"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 8
+					id: "7A0826459F179CE3"
+					item: {
+						count: 1
+						id: "waystones:warp_dust"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7418598164F3FC31"
+				item: { count: 1, id: "waystones:twinbound_feather" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4B44304F44D51731"]
+			id: "3956AC773EE70973"
+			rewards: [
+				{
+					id: "0977BF2FD7DD6E60"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 8
+					id: "397679E014440015"
+					item: {
+						count: 1
+						id: "waystones:warp_dust"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "579E90F9BD94C290"
+				item: { count: 1, id: "waystones:epitaph" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["01728D78D80C9F7E"]
+			id: "58632D64EB378C55"
+			rewards: [
+				{
+					id: "5FD3FDB04A0BA269"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "288072E5D9714530"
+					item: {
+						count: 1
+						id: "waystones:warp_stone"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "016C75CF56F2A150"
+				item: { count: 1, id: "waystones:blue_sharestone" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
+	]
+}
