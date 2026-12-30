@@ -1,0 +1,2 @@
+# Keep the initial loading screen until NeoForge has registered its network channels.
+hideOverlays = "RELOADING"

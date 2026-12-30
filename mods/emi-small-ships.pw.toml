@@ -1,0 +1,13 @@
+name = "EMI: Small Ships"
+filename = "smallships_emi-neoforge-1.21.1-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/afDsd5tj/versions/me3wN82S/smallships_emi-neoforge-1.21.1-1.0.0.jar"
+hash-format = "sha512"
+hash = "5bd6764e0d4d5520667382783543ad46a090f04ffd2250b9ef14612f5d81fcd14d8fae2316c665046dac901836c905cce0d33bc860cea2c1df2259cf5b3ab299"
+
+[update]
+[update.modrinth]
+mod-id = "afDsd5tj"
+version = "me3wN82S"

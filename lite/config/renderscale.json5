@@ -1,0 +1,6 @@
+{
+	// Shypit: render the 3D world at 75% of the Retina framebuffer, UI stays sharp. Change in-game with the RenderScale key.
+	"scale": 0.75,
+	"forceLinear": false,
+	"irisScale": -1.0
+}

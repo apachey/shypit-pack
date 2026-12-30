@@ -1,0 +1,155 @@
+# Don't change this! Version used to track needed updates.
+version = 0
+redstoneBlockDust = false
+redstoneBlockDustDensity = "DEFAULT"
+redstoneDustEmittingBlocks = [
+    "minecraft:redstone_block"
+]
+glowstoneBlockDust = false
+glowstoneBlockDustDensity = "DEFAULT"
+glowstoneDustEmittingBlocks = [
+    "minecraft:glowstone"
+]
+netherOnlyGlowstoneBlockDust = false
+beehivesHaveSleepingZs = false
+torchflowerSmoke = "DEFAULT"
+torchflowerFlames = false
+dragonEggParticles = false
+replaceEndPortalSmoke = false
+pumpkinCarvedParticles = false
+anvilBreakParticles = false
+anvilUseParticles = false
+grindstoneUseParticles = false
+smithingTableUseParticles = false
+stonecutterUseParticles = false
+cauldronUseParticles = false
+cauldronCleanItemSounds = false
+compostingCompostParticles = false
+compostingItemParticles = false
+commandBlockParticles = "OFF"
+commandBlockParticlesDensity = 1.0
+slimeBlockBounceSounds = false
+beaconParticlesDisplayType = "OFF"
+beaconParticlesDensity = 10
+beaconParticlesSpeed = 1.0
+respawnAnchorParticles = false
+beehiveShearParticles = false
+endPortalParticles = false
+leavesDecayEffects = false
+farmlandDestroyEffects = false
+amethystSparkleDisplayType = "OFF"
+amethystSparkleEmittingBlocks = [
+    "minecraft:amethyst_block",
+    "minecraft:budding_amethyst"
+]
+amethystSparkleSounds = false
+floweringAzaleaPetals = false
+sculkBlockSculkDust = false
+sculkVeinSculkDust = false
+sculkShriekerDestroySouls = false
+sculkCatalystDestroySouls = false
+calibratedSculkSensorAmethystSparkle = false
+campfireSizzlingSoundVolume = 0.5
+replacePowderSnowFlakes = false
+lavaCauldronEffects = false
+enderEyePlacedRings = false
+enderEyePlacedRingsDuration = 10
+enderEyePlacedParticlesDisplayType = "BOTH"
+eyeColors = [
+    [ "minecraft:ender_eye", { r = 122, g = 186, b = 171 } ]
+]
+endPortalFrameParticlesDisplayType = "OFF"
+endPortalFrameParticlesDensity = 1.0
+replaceOminousVaultConnection = false
+cobwebMovementSounds = false
+cakeEatParticles = false
+cakeEatSounds = false
+rainWaterRipples = false
+rainWaterRipplesDensity = 0.0
+underwaterBlockBreakBubbles = false
+decoratedPotsSpawnBubbles = false
+decoratedPotsInteractionBubbles = false
+openingBarrelsSpawnsBubbles = false
+openingChestsSpawnsBubbles = false
+chestsOpenRandomlyUnderwaterFrequency = 5
+randomChestOpeningNeedsSoulSand = false
+randomChestOpeningSoundVolume = 0.25
+dispenseItemBubbles = false
+rainIncreasesLeavesSpawningParticles = false
+purpleMonsterSpawnerParticles = false
+monsterSpawnerSpawnMobSoundVolume = 1.0
+monsterSpawnerAmbientSoundVolume = 1.0
+replaceCopperElectricitySparks = false
+comparatorRedstoneDust = false
+magmaSmoke = "OFF"
+magmaFrostWalkerSteam = false
+magmaFrostWalkerSounds = false
+redstoneRailDustParticles = false
+itemEnchantedParticlesDisplayType = "OFF"
+improvedWitherRoseParticles = false
+
+[sparks]
+removeVanillaCampfireSparks = false
+candleSparks = false
+furnaceSparks = false
+fireSparks = false
+campfireSparks = false
+torchSparks = false
+lanternSparksDensity = 5
+lavaSparksDisplayType = "OFF"
+lavaSparksDensity = 1.0
+brewingStandSparks = false
+monsterSpawnerSparks = false
+
+[updatedSmoke]
+candleSmoke = false
+furnaceSmoke = false
+fireSmoke = false
+torchSmoke = false
+campfireDowseSmoke = false
+
+[steam]
+lavaFizzSteam = false
+replaceCampfireFoodSmoke = false
+spongeDryingOutSteam = false
+replaceRainEvaporationSteam = false
+lavaCauldronsEvaporateRain = false
+spawnLogic = "BRIGHTNESS"
+steamingWater = false
+boilingWater = false
+steamingWaterCauldron = false
+boilingWaterCauldron = false
+steamingThreshold = 11
+boilingThreshold = 13
+
+[fallingBlocks]
+dustyBlocks = [
+    "minecraft:sand",
+    "minecraft:suspicious_sand",
+    "minecraft:red_sand",
+    "minecraft:gravel",
+    "minecraft:suspicious_gravel",
+    "minecraft:white_concrete_powder",
+    "minecraft:orange_concrete_powder",
+    "minecraft:magenta_concrete_powder",
+    "minecraft:light_blue_concrete_powder",
+    "minecraft:yellow_concrete_powder",
+    "minecraft:lime_concrete_powder",
+    "minecraft:pink_concrete_powder",
+    "minecraft:gray_concrete_powder",
+    "minecraft:light_gray_concrete_powder",
+    "minecraft:cyan_concrete_powder",
+    "minecraft:purple_concrete_powder",
+    "minecraft:blue_concrete_powder",
+    "minecraft:brown_concrete_powder",
+    "minecraft:green_concrete_powder",
+    "minecraft:red_concrete_powder",
+    "minecraft:black_concrete_powder"
+]
+whileFallingDust = false
+whileFallingDustStartDistance = 3
+onLandDust = false
+onLandSound = false
+weakSupportDust = false
+weakSupportDustDensity = 1
+replaceDustWithBubblesUnderwater = false

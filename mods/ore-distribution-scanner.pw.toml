@@ -1,0 +1,13 @@
+name = "Ore Distribution Scanner"
+filename = "OreDistributionScanner-2.3.0-NEOFORGE.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/MUv97Uew/versions/juQz5TzA/OreDistributionScanner-2.3.0-NEOFORGE.jar"
+hash-format = "sha512"
+hash = "cbe12321c6b1e50cab2bb2de1ecbe33cb2bac18606ad90e1ccebb8fe2eeac6e8cdec0c956c36967eb830bffcccc4ee6d0ed31039b7927fb65d2ca06994e14cdf"
+
+[update]
+[update.modrinth]
+mod-id = "MUv97Uew"
+version = "juQz5TzA"

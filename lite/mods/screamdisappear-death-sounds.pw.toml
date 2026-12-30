@@ -1,0 +1,13 @@
+name = "Scream & Disappear Death Sounds"
+filename = "scream_disappear_ds-1.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pUeqNKdH/versions/toPxF3kl/scream_disappear_ds-1.1.1.jar"
+hash-format = "sha512"
+hash = "9744a3381873c3926c8e26d1225d1713b890b0e080d41673e8acf473647e288a072f7f1d32564baeee0236de991bdfb8f2a06238f63717503655a72625bc818f"
+
+[update]
+[update.modrinth]
+mod-id = "pUeqNKdH"
+version = "toPxF3kl"

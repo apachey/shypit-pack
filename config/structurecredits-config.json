@@ -1,0 +1,13 @@
+{
+  "active": true,
+  "showOnlyOneTime": true,
+  "chatMessage": false,
+  "showCreator": false,
+  "customStructureName": {},
+  "dontShowAll": [],
+  "dontShow": [
+    "minecraft:mineshaft",
+    "minecraft:mineshaft_mesa",
+    "minecraft:buried_treasure"
+  ]
+}

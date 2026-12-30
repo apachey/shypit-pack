@@ -1,0 +1,1 @@
+# Marker of the Lite pack: shypit-fixes reads it (mipmap 2 once per game folder). Do not delete.

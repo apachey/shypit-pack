@@ -1,0 +1,50 @@
+{
+  "mod_priorities": [
+    "minecraft",
+    "spelunkery",
+    "farmersdelight"
+  ],
+  "priority_overrides": {},
+  "stone_variants": [
+    "stone",
+    "andesite",
+    "deepslate",
+    "diorite",
+    "granite",
+    "netherrack",
+    "end_stone"
+  ],
+  "tags": [
+    "c:dusts/{material}",
+    "c:gears/{material}",
+    "c:gems/{material}",
+    "c:ingots/{material}",
+    "c:nuggets/{material}",
+    "c:plates/{material}",
+    "c:raw_materials/{material}",
+    "c:rods/{material}",
+    "c:storage_blocks/raw_{material}",
+    "c:storage_blocks/{material}",
+    "c:wires/{material}",
+    "c:salt",
+    "c:drinks/milk_bottle"
+  ],
+  "ignored_tags": [
+    "c:dusts/salt"
+  ],
+  "ignored_items": [
+    "spelunkery:raw_magnetite",
+    "spelunkery:raw_magnetite_block",
+    "thaumaturge:raw_cinnabar"
+  ],
+  "ignored_recipe_types": [
+    "cucumber:shaped_tag"
+  ],
+  "ignored_recipe_ids": [
+    "farmersdelight:milk_bottle",
+    "neapolitan:milk_bottle"
+  ],
+  "recipe_viewer_hiding": true,
+  "loot_unification": true,
+  "ignored_loot_tables": []
+}
